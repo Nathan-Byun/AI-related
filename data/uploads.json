@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04",
+ "updatedAt": "2026-12-05",
  "note": "요약은 각 채널·사이트가 쓴 설명 앞부분이라 원문 언어 그대로 나옵니다.",
  "channels": {
   "agentjayz": {
@@ -110,7 +110,7 @@
      "s": "When installing a large nut on a rotating part, how to hold that part so the nut can be tightened."
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "asianometry": {
    "items": [
@@ -220,10 +220,17 @@
      "s": "Links: - Patreon (Support the channel directly!): - X: - Newsletter & Podcast (available through Stratechery Plus): - LinkedIn (feel free…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "bigclive": {
    "items": [
+    {
+     "k": "wkGge61MUXI",
+     "t": "Ultra-optimised panel voltage meter (with schematic)",
+     "u": "https://www.youtube.com/watch?v=wkGge61MUXI",
+     "d": "2026-12-04",
+     "s": "This panel mounting voltage display has only nine components including the display. It's a great example of cost optimising and space…"
+    },
     {
      "k": "Kwce5DybKhk",
      "t": "Cheap disco light with an exciting and dangerous secret menu",
@@ -321,16 +328,9 @@
      "u": "https://www.youtube.com/shorts/zfff9DssyMM",
      "d": "2026-11-15",
      "s": "The peril of \"officials\" making up badly implemented rules and regulations."
-    },
-    {
-     "k": "qwVweWMjqzk",
-     "t": "AliExpress unbagging joy - Rivet-nut kits, Fakita 220V inverter, 3V COB LED modules",
-     "u": "https://www.youtube.com/watch?v=qwVweWMjqzk",
-     "d": "2026-11-14",
-     "s": "Another bewilderment of technical goodies from AliExpress for us to explore. These videos are not sponsored by AliExpress. I buy all these…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "branch": {
    "items": [
@@ -412,7 +412,7 @@
      "s": "Take a journey inside a modern CPU, from its 26 billion transistors down to the microscopic building blocks that power computation. Explore…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "chargerlab": {
    "items": [
@@ -522,7 +522,7 @@
      "s": "If you wanna buy the tester of ChargerLAB POWER-Z, you can visit our Amazon store: United States: Deutschland: United Kingdom: France:…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "curiousmarc": {
    "items": [
@@ -632,7 +632,7 @@
      "s": "We take a field trip to Lumafield, who graciously helped us X-raying our Apollo and B-52 items, using their incredible 3D Tomography…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "highyield": {
    "items": [
@@ -651,7 +651,7 @@
      "s": "A deep-dive into the 2nm Apple A20 Pro SoC, based on die shots from @SemiAnalysis STEEL. How does the first TSMC N2 chip work? Check out…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "ifixit": {
    "items": [
@@ -761,7 +761,7 @@
      "s": "Subscribe to our channel for all our latest teardown and repair videos! Follow us on Twitter: Check us out on Facebook: Sign up for our…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "labmuffin": {
    "items": [
@@ -871,7 +871,7 @@
      "s": "MY BOOK 📖 The Science of Beauty: Shop more of my favorite products here: Subscribe for videos every fortnight: In this video: Blog post…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "munro": {
    "items": [
@@ -981,7 +981,7 @@
      "s": "We talk with Wisk Aero to explore the engineering, design, and technology behind the future of autonomous electric aviation. During our…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "practical": {
    "items": [
@@ -1077,10 +1077,38 @@
      "s": "The complex engineering involved in demolishing the I-74 Mississippi River Bridge. 🌌Get Nebula using my link for 50% off an annual…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "roseanvil": {
    "items": [
+    {
+     "k": "TEDlf6WCNdg",
+     "t": "the best of all",
+     "u": "https://www.youtube.com/shorts/TEDlf6WCNdg",
+     "d": "2026-12-04",
+     "s": "We brought back the @thorogood_usa Roofer Boot and cut it in half to see what's inside. Get your own roofer boot now through the link in…"
+    },
+    {
+     "k": "RUxoCuncLSI",
+     "t": "✋🤚 25% off Sitewide Black Friday Sale is NOW LIVE! Don't miss the biggest sale of the year 🔗in bio",
+     "u": "https://www.youtube.com/shorts/RUxoCuncLSI",
+     "d": "2026-12-04",
+     "s": "✋🤚 25% off Sitewide Black Friday Sale is NOW LIVE! Don't miss the biggest sale of the year. Link in bio to shop now {0}"
+    },
+    {
+     "k": "d4DS4_0Fh0M",
+     "t": "New NB# x Sci Fi Fantasy Collab Shoes!",
+     "u": "https://www.youtube.com/shorts/d4DS4_0Fh0M",
+     "d": "2026-12-04",
+     "s": "I was a little excited about the New Balance Numeric x Sci-Fi Fantasy Collab dropping today, sue me."
+    },
+    {
+     "k": "c4f0Wt-kRNw",
+     "t": "Here's how Boot Breakers are made here in our Salt Lake City Shop",
+     "u": "https://www.youtube.com/shorts/c4f0Wt-kRNw",
+     "d": "2026-12-04",
+     "s": "Here's how Boot Breakers are made here in our Salt Lake City Shop. Foam Boot Breakers take the pain out of breaking in new boots. Leather…"
+    },
     {
      "k": "8bOrJq2hIvg",
      "t": "Which style is right for your toes? The Thorogood Roofer is live now",
@@ -1157,37 +1185,9 @@
      "u": "https://www.youtube.com/shorts/llJ-_GTwnTk",
      "d": "2026-11-29",
      "s": "The Roofer Boot is Back. Sign up for our limited-edition email list to be ready for this drop, link in bio. @thorogood_usa {8}"
-    },
-    {
-     "k": "MSqJNV_0Wxk",
-     "t": "The Toughest Monkey Boot in the World - Franks",
-     "u": "https://www.youtube.com/watch?v=MSqJNV_0Wxk",
-     "d": "2026-11-28",
-     "s": "Shop the Rose Anvil BLACK FRIDAY SALE HERE! 25% off site wide - Get your BOOT BREAKERS INSOLES HERE! - Buy here to help support the channel…"
-    },
-    {
-     "k": "xKAz_4TyKUQ",
-     "t": "making it perfect",
-     "u": "https://www.youtube.com/shorts/xKAz_4TyKUQ",
-     "d": "2026-11-28",
-     "s": "What would you change to make your perfect roofer boot? We took apart some of Thorogood's old roofer boots to find out what makes them…"
-    },
-    {
-     "k": "-c2qFT-57WQ",
-     "t": "Pulled from the archives",
-     "u": "https://www.youtube.com/shorts/-c2qFT-57WQ",
-     "d": "2026-11-28",
-     "s": "We've been cooking up something with @thorogood_usa Sign up for our limited-edition email list to be ready for this drop, link in bio. {8}"
-    },
-    {
-     "k": "OsKL1IqPakM",
-     "t": "Why No One Makes Wide Skate Shoes - Splay Rev (skateboard shoe review)",
-     "u": "https://www.youtube.com/watch?v=OsKL1IqPakM",
-     "d": "2026-11-27",
-     "s": "Will a more foot shaped shoe help you skate? Check out Splay Wide Toe skate shoes here - In the video it is mentioned that the Impact…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "techconn": {
    "items": [
@@ -1241,10 +1241,31 @@
      "s": "Make it breezy. Dan's video on Moss Ceiling Fans: Other stuff: Technology Connections on Bluesky: Technology Connections on Mastodon: Have…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "weber": {
    "items": [
+    {
+     "k": "rDfn17Z0Cpc",
+     "t": "Part 1: Automotive Differentials, How an Open Differential Works #shorts",
+     "u": "https://www.youtube.com/shorts/rDfn17Z0Cpc",
+     "d": "2026-12-05",
+     "s": "Part 1 of the Automotive Differentials series. In an open differential, the wheel that loses traction gets all the power and the wheel that…"
+    },
+    {
+     "k": "wv6q-MLlhtc",
+     "t": "Part 5: Acura Sport Hybrid, Fifth to Sixth gear shift #shorts",
+     "u": "https://www.youtube.com/shorts/wv6q-MLlhtc",
+     "d": "2026-12-04",
+     "s": "Part 5 of the Acura Sport Hybrid dual-clutch series: while you're still in fifth, you pre-position sixth, then release the odd clutch and…"
+    },
+    {
+     "k": "cqGbHo7N7fs",
+     "t": "It's Dexron, Not Dextron #shorts",
+     "u": "https://www.youtube.com/shorts/cqGbHo7N7fs",
+     "d": "2026-12-04",
+     "s": "GM six speeds take Dexron VI, eight speeds take Dexron HP, and a service bulletin calls for Mobil 1 LV ATF HP if you have torque converter…"
+    },
     {
      "k": "3Nb-G6OW0iI",
      "t": "Part 4: Acura Sport Hybrid, Fourth to Fifth gear shift #shorts",
@@ -1328,87 +1349,80 @@
      "u": "https://www.youtube.com/shorts/qeE5ahHp8_4",
      "d": "2026-11-28",
      "s": "On the Subaru Crosstrek Hybrid, EV mode uses only motor generator 2, a 3.4286:1 planetary reduction and a 202 Nm (149 lb-ft) rotor. Full…"
-    },
-    {
-     "k": "yJHirzTjfjE",
-     "t": "Mustang Mach-E GT: Front and Rear Rotors Are Identical #shorts",
-     "u": "https://www.youtube.com/shorts/yJHirzTjfjE",
-     "d": "2026-11-28",
-     "s": "Both rotors are rated 201 kW (281.5 hp) and 430 Nm (317 lb-ft). Two of them make the 634 lb-ft Ford advertises, but the horsepower is held…"
-    },
-    {
-     "k": "NwtitwwWBpE",
-     "t": "Tesla Low-Voltage Battery Swap: 16-Volt for 12.8-Volt #shorts",
-     "u": "https://www.youtube.com/shorts/NwtitwwWBpE",
-     "d": "2026-11-27",
-     "s": "Tesla Low-Voltage Battery Swap: 16-Volt for 12.8-Volt To swap it: power off from the safety menu, unplug the battery connector and the…"
-    },
-    {
-     "k": "D5Ysuoe7Cf4",
-     "t": "Toyota i-FORCE MAX Hybrid Module Is 9 Inches Wide #shorts",
-     "u": "https://www.youtube.com/shorts/D5Ysuoe7Cf4",
-     "d": "2026-11-27",
-     "s": "Toyota i-FORCE MAX Hybrid Module Is 9 Inches Wide The hybrid module between the engine and transmission is 9 inches (228.6 mm) wide, so it…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "hackaday_web": {
    "items": [
     {
-     "k": "https://hackaday.com/?p=1432224",
-     "t": "Magic Cards Head to the Bottom of the Ocean",
-     "u": "https://hackaday.com/2026/12/04/magic-cards-head-to-the-bottom-of-the-ocean/",
+     "k": "https://hackaday.com/?p=1432382",
+     "t": "A Better Spice",
+     "u": "https://hackaday.com/2026/12/04/a-better-spice/",
+     "d": "2026-12-05",
+     "s": "The daddy of all circuit analysis software is SPICE, which has its origins in research performed at the University of California, Berkeley,…"
+    },
+    {
+     "k": "https://hackaday.com/?p=1432026",
+     "t": "Meshtastic Pager Rebuild Gets Phone Pairing, Product Launch",
+     "u": "https://hackaday.com/2026/12/04/meshtastic-pager-rebuild-gets-phone-paring-product-launch/",
      "d": "2026-12-04",
-     "s": "Knowing the audience of Hackaday, we’re fairly sure a sizable percentage of our readers will have played Magic: The Gathering (MTG) at some…"
+     "s": "A while back we featured a project that converted a Motorola T900 pager into an ESP32 Meshtastic node, and it’s since turned into a product…"
     },
     {
-     "k": "https://hackaday.com/?p=1432229",
-     "t": "A Rocket Boiler With An Extra Heat Exchanger",
-     "u": "https://hackaday.com/2026/12/03/a-rocket-boiler-with-an-extra-heat-exchanger/",
+     "k": "https://hackaday.com/?p=1432302",
+     "t": "Optimizing an ePaper-based Device’s Software",
+     "u": "https://hackaday.com/2026/12/04/optimizing-an-epaper-based-devices-software/",
      "d": "2026-12-04",
-     "s": "The rocket stove, designed to burn solid fuel completely and extract heat from secondary combustion in a long flue, is central to many…"
+     "s": "In his quest to make an efficient, 30 FPS-capable ePaper handheld console, [Bo Made It] found that although power usage dropped after…"
     },
     {
-     "k": "https://hackaday.com/?p=1432202",
-     "t": "Mainline Linux on a Mac Plus",
-     "u": "https://hackaday.com/2026/12/03/mainline-linux-on-a-mac-plus/",
+     "k": "https://hackaday.com/?p=1432299&preview=true&preview_id=1432299",
+     "t": "Hackaday Podcast Episode 397: Polymaths, Packets, and Pocketwatches",
+     "u": "https://hackaday.com/2026/12/04/hackaday-podcast-episode-397-polymaths-packets-and-pocketwatches/",
      "d": "2026-12-04",
-     "s": "The first Linux kernels targeted the Intel 386 platform, and while that particular CPU is no longer supported, it’s likely that many of you…"
+     "s": "It’s a chilly December night on the rainy edge of Western Europe, as Elliot is joined by Jenny List for a look at the week in Hackaday. We…"
     },
     {
-     "k": "https://hackaday.com/?p=1432170",
-     "t": "Vintage VFDs Meet Vintage ICs in Modern Clock Build",
-     "u": "https://hackaday.com/2026/12/03/vintage-vfds-meet-vintage-ics-in-modern-clock-build/",
+     "k": "https://hackaday.com/?p=1432284",
+     "t": "A Look at the TMC2208 Stepper Driver Die",
+     "u": "https://hackaday.com/2026/12/04/a-look-at-the-tmc2208-stepper-driver-die/",
      "d": "2026-12-04",
-     "s": "Clocks: The Ultimate Hack? That might be debatable, especially depending on who you ask. But when you add VFDs and vintage silicon to the…"
+     "s": "The TMC2208 from 2018 was a pretty big leap forward for stepper drivers, bringing nice features such as silent operation. When…"
     },
     {
-     "k": "https://hackaday.com/?p=1432180",
-     "t": "A Robot Dog For The Rest Of Us",
-     "u": "https://hackaday.com/2026/12/03/a-robot-dog-for-the-rest-of-us/",
-     "d": "2026-12-03",
-     "s": "We’ve all seen those robot dogs from the well-known robotics company, the mildly creepy ones that exude surveillance state vibes. But how…"
+     "k": "https://hackaday.com/?p=1432183",
+     "t": "This Week In Security: Air Force Cloud Breach, 1Password Hacked, usb2shell, Crypto Bombshells",
+     "u": "https://hackaday.com/2026/12/04/this-week-in-security-air-force-cloud-breach-1password-hacked-usb2shell-crypto-bombshells/",
+     "d": "2026-12-04",
+     "s": "Last week we wrapped up a bad month for federal networks, and the holiday weekend didn’t slow things down. Reuters reports that attackers…"
     },
     {
-     "k": "https://hackaday.com/?p=1432004",
-     "t": "Linux Fu: The Wayland Submission",
-     "u": "https://hackaday.com/2026/12/03/linux-fu-the-wayland-submission/",
-     "d": "2026-12-03",
-     "s": "X11 was a brilliant design, though it certainly lacked in some areas that were less important when it was born. However, a funny thing…"
-    },
-    {
-     "k": "https://hackaday.com/?p=1432102",
-     "t": "Stabilizing Z-Pinch Nuclear Fusion With Sheared Flow",
-     "u": "https://hackaday.com/2026/12/03/stabilizing-z-pinch-nuclear-fusion-with-sheared-flow/",
-     "d": "2026-12-03",
-     "s": "After the taming of fission in the 1940s, physicists were confident that they were on the verge of doing the same with nuclear fusion…"
+     "k": "https://hackaday.com/?p=1432262",
+     "t": "Examining Counterfeit Micro SD Cards in Linux",
+     "u": "https://hackaday.com/2026/12/04/examining-counterfeit-micro-sd-cards-in-linux/",
+     "d": "2026-12-04",
+     "s": "As the cost of storage climbs, so to do does the likelihood that you’ll come across counterfeit hardware in the wild. Unfortunately these…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "chargerlab_web": {
    "items": [
+    {
+     "k": "https://www.chargerlab.com/teardown-of-the-torras-ice-cube-max-60w-gan-charger-cq35/",
+     "t": "Teardown of the TORRAS Ice Cube MAX 60W GaN Charger (CQ35)",
+     "u": "https://www.chargerlab.com/teardown-of-the-torras-ice-cube-max-60w-gan-charger-cq35/",
+     "d": "2026-12-04",
+     "s": "The TORRAS Ice Cube MAX 60W GaN Charger features a dual-layer, ice-like translucent housing with a titanium sand silver finish."
+    },
+    {
+     "k": "https://www.chargerlab.com/teardown-of-the-apple-70w-power-adapter-a3543-1/",
+     "t": "Teardown of the Apple 70W Power Adapter (A3543)",
+     "u": "https://www.chargerlab.com/teardown-of-the-apple-70w-power-adapter-a3543-1/",
+     "d": "2026-12-04",
+     "s": "Apple's new 70W USB-C GaN Power Adapter keeps the company's iconic compact block-style design and adds support for PD3.2 SPR AVS fast…"
+    },
     {
      "k": "https://www.chargerlab.com/chargerlab-power-z-km003c-reveals-the-charging-protocols-of-the-nimble-sharepower-portable-battery-charger/",
      "t": "ChargerLAB POWER-Z KM003C Reveals the Charging Protocols of the Nimble SharePower Portable Battery Charger",
@@ -1464,23 +1478,9 @@
      "u": "https://www.chargerlab.com/how-murata-powers-ai-data-centers-33kw-ocp-power-shelf-and-200kw-plus-rack-solutions-1/",
      "d": "2026-11-27",
      "s": "Murata is bringing serious power to AI data centers with its latest 33kW Power Shelf, designed to meet the growing demands of…"
-    },
-    {
-     "k": "https://www.chargerlab.com/teardown-of-the-gospower-2400w-titanium-crps-redundant-power-supply-g1302-2400wnd/",
-     "t": "Teardown of the Gospower 2400W Titanium CRPS Redundant Power Supply (G1302-2400WND)",
-     "u": "https://www.chargerlab.com/teardown-of-the-gospower-2400w-titanium-crps-redundant-power-supply-g1302-2400wnd/",
-     "d": "2026-11-26",
-     "s": "Gospower’s G1302-2400WND server power supply supports 100–127V and 200–240V AC input, along with 240V DC input."
-    },
-    {
-     "k": "https://www.chargerlab.com/a-visit-to-ttec-in-t%C3%BCrkiye-chargerlab-vlog/",
-     "t": "A Visit to ttec in Türkiye | ChargerLAB Vlog",
-     "u": "https://www.chargerlab.com/a-visit-to-ttec-in-t%C3%BCrkiye-chargerlab-vlog/",
-     "d": "2026-11-25",
-     "s": "We recently traveled to Istanbul, Türkiye, where we visited TESAN, the famous company behind the Turkish consumer electronics brand ttec."
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "shirriff": {
    "items": [
@@ -1555,16 +1555,23 @@
      "s": ""
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "semieng": {
    "items": [
+    {
+     "k": "https://semiengineering.com/?p=24285008",
+     "t": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
+     "u": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
+     "d": "2026-12-04",
+     "s": "A flexible verification framework that accommodates different levels of UCIe.mem integration. The post Verifying UCIe.mem: A Scalable…"
+    },
     {
      "k": "https://semiengineering.com/?p=24284977",
      "t": "Chip Industry Week In Review",
      "u": "https://semiengineering.com/chip-industry-week-in-review-166/",
      "d": "2026-12-04",
-     "s": "Mr. Nvidia goes to Washington; high-NA EUV advances; fab and materials capacity expansions; new AI inference architectures; optical…"
+     "s": "Mr. Nvidia goes to Washington; high-NA EUV advances; Rapidus delays; Intel's HBM validation; fab and materials capacity expansions; new AI…"
     },
     {
      "k": "https://semiengineering.com/?p=24284952",
@@ -1602,13 +1609,6 @@
      "s": "Programmable power controls and AI-driven efficiency are expanding attack surfaces from chip-level voltage regulators to the electrical…"
     },
     {
-     "k": "https://semiengineering.com/?p=24285008",
-     "t": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
-     "u": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
-     "d": "2026-12-03",
-     "s": "A flexible verification framework that accommodates different levels of UCIe.mem integration. The post Verifying UCIe.mem: A Scalable…"
-    },
-    {
      "k": "https://semiengineering.com/?p=24284941",
      "t": "Are Automobiles Physical AI?",
      "u": "https://semiengineering.com/are-automobiles-physical-ai/",
@@ -1630,7 +1630,7 @@
      "s": "Advances in semiconductors, sensors, and AI are expanding what medical technology can accomplish. The post Medical Chips Move Beyond…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "eevblog": {
    "items": [
@@ -1740,7 +1740,7 @@
      "s": "Get paid $175/hr to train AI how to use Altium Designer so it can replace your own job as a PCB designer! Forum: Web Site: Hardware Store:…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "mikes": {
    "items": [
@@ -1773,7 +1773,7 @@
      "s": "Telonic instruments ( UK) : Product page : User manual :"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "dgw": {
    "items": [
@@ -1883,11 +1883,11 @@
      "s": "What's inside cheap neon test screwdrivers and why they could be dangerous. Risk of electric shock. The DMT-99 multimeter: The previous…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "engguy": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "strange": {
    "items": [
@@ -1990,7 +1990,7 @@
      "s": ""
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "greatscott": {
    "items": [
@@ -2100,7 +2100,7 @@
      "s": "Full video: Facebook: Twitter: Instagram: TikTok: Discord: Support me for more videos: #diy #electronics #project #led #circuit…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "julian": {
    "items": [
@@ -2140,7 +2140,7 @@
      "s": "The TPS61178 is a remarkably robust device. I did a number of bad things to it and it survived."
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "kasyan": {
    "items": [
@@ -2229,7 +2229,7 @@
      "s": "Flashforge Creator 5 Original Instagram TikTok Facebook Multimeters Laboratory power supplies Soldering iron Soldering stations…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "voltlog": {
    "items": [
@@ -2262,7 +2262,7 @@
      "s": "In this Voltlog episode, we dive into repairing a dead Shelly EM energy monitoring relay that failed after 4 years and 2 months of…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "spiess": {
    "items": [
@@ -2274,7 +2274,7 @@
      "s": "Too often, AI coding is still open-loop: prompt, code, hope. You do the flashing, find the bugs, and explain what went wrong. Again and…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "benheck": {
    "items": [
@@ -2384,7 +2384,7 @@
      "s": ""
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "techmoan": {
    "items": [
@@ -2494,7 +2494,7 @@
      "s": "Whilst you could play CDs in a video disc player - you might not want to. MERCHANDISE Techmoan Merchandise is available from SUBSCRIBE…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "jre": {
    "items": [
@@ -2604,7 +2604,7 @@
      "s": "OPPO invited me out to their factory to see where smartphones are born. This is the brand new OPPO Find X10 Pro Max - the worlds first…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "pbk": {
    "items": [
@@ -2714,10 +2714,17 @@
      "s": "#shorts Xiaomi Poco X8 Power Unboxing ASMR. Twitter / X: Instagram: Patreon: TikTok: Smartphone Tool Set: Pry Picks: Other Tool Sets:…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "prg": {
    "items": [
+    {
+     "k": "il7gN1itrzI",
+     "t": "How Is This Still Working…? #Shorts",
+     "u": "https://www.youtube.com/shorts/il7gN1itrzI",
+     "d": "2026-12-04",
+     "s": "Teardown Academy: Repair Tools & Camera Gear: Tech News & Articles: Mail-In Repair Requests — Canada & US: Contact: Business &…"
+    },
     {
      "k": "3m4rmmQ4cIo",
      "t": "The Ultimate Apocalypse Phone… #Shorts",
@@ -2815,16 +2822,9 @@
      "u": "https://www.youtube.com/shorts/mPL07XOunXY",
      "d": "2026-11-12",
      "s": "Teardown Academy: Repair Tools & Camera Gear: Tech News & Articles: Mail-In Repair Requests — Canada & US: Contact: Business &…"
-    },
-    {
-     "k": "dEk5KyrLs10",
-     "t": "They Finally Did It… #Shorts",
-     "u": "https://www.youtube.com/shorts/dEk5KyrLs10",
-     "d": "2026-11-11",
-     "s": "Grab your iPhone Duo Grip Case here: dbrand.com/phonerepairguru Teardown Academy: Repair Tools & Camera Gear: Tech News & Articles: Mail-In…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "hugh": {
    "items": [
@@ -2920,10 +2920,17 @@
      "s": "Old laptops are falling apart with brittle plastics, dead hard drivers and failing displays. This poor PowerBook 150 is suffering from it…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "rewa": {
    "items": [
+    {
+     "k": "j2g-3GAAWRw",
+     "t": "Inside @Zenfabr Lab: Cable Reliability Testing! 🔬",
+     "u": "https://www.youtube.com/shorts/j2g-3GAAWRw",
+     "d": "2026-12-04",
+     "s": "From 12,000 bend cycles to extreme temperature and humidity tests, every detail is tested for reliability and durability. 💪 Built for…"
+    },
     {
      "k": "4rWJBYpnRfs",
      "t": "Strong Hold, Long-Lasting Stability! Air-Powered Motherboard Fixture",
@@ -3021,16 +3028,9 @@
      "u": "https://www.youtube.com/shorts/ukvA8wQT_hA",
      "d": "2026-11-19",
      "s": ""
-    },
-    {
-     "k": "RiO8JCmisyk",
-     "t": "Your Repair Bench Needs This! Discover the new REFOX ProMat RS31.",
-     "u": "https://www.youtube.com/shorts/RiO8JCmisyk",
-     "d": "2026-11-19",
-     "s": "For more discounts, you can contact our wholesale team: Feel free to contact us regarding of wholesale businees and product marketing…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "rossmann": {
    "items": [
@@ -3140,7 +3140,7 @@
      "s": ""
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "ipadrehab": {
    "items": [
@@ -3152,10 +3152,17 @@
      "s": "We have seen many iPhone 16 pro max that have motherboard damage to the display circuit. This case has some twists and turns and is really…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "tronicsfix": {
    "items": [
+    {
+     "k": "xHdDGnoSzck",
+     "t": "I Bought an “Untested” PS5 PRO on eBay. Huge Gamble!",
+     "u": "https://www.youtube.com/watch?v=xHdDGnoSzck",
+     "d": "2026-12-04",
+     "s": "Check out Werewolf VFLEX USB-C game console power adapters: ►Tools & Parts I Use (paid link): ►TronicsFix Game Console Repair Forum: 🎵 Like…"
+    },
     {
      "k": "BKCOpUYDjUQ",
      "t": "They SCAMMED my Viewer! Let’s Fix it.",
@@ -3253,16 +3260,9 @@
      "u": "https://www.youtube.com/watch?v=hT3Bu7Ghz0s",
      "d": "2026-09-04",
      "s": "Claim your 10 Free Meals by using code TRONICSFIXHFCRWY at ! One free meal per box with active subscriptionGet a a FREE Caraway Food…"
-    },
-    {
-     "k": "BOBD2UOc57g",
-     "t": "Is Whatnot a Scam? I Bought Expensive Tech to Find Out",
-     "u": "https://www.youtube.com/watch?v=BOBD2UOc57g",
-     "d": "2026-08-28",
-     "s": "I bought a bunch of consoles on Whatnot - but what exactly did I get? And were they worth what I paid? Let's find out! ►Tools & Parts I Use…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "gn": {
    "items": [
@@ -3372,7 +3372,7 @@
      "s": "SUPPORT US: Get the GN Disc Packs or our freshly restocked Microslop shirts! NVIDIA's GTC has changed over the years. GTC Berlin 2026 sees…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "der8auer": {
    "items": [
@@ -3482,10 +3482,31 @@
      "s": "Check out the new Thermal Grizzly Duronaut: --------------------------------------------------------- Music / Credits: Outro: 1998 Beats -…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "buildzoid": {
    "items": [
+    {
+     "k": "dL9C6yb5QkM",
+     "t": "Testing out the Asrock X870E Taichi OCF",
+     "u": "https://www.youtube.com/watch?v=dL9C6yb5QkM",
+     "d": "2026-12-05",
+     "s": "Patreon: Twitch: Music: #overclocking #AMD #AM5 #X870E #Asrock #Ryzen"
+    },
+    {
+     "k": "jCo2MMcx5l0",
+     "t": "Testing out the Asrock X870E Taichi OCF",
+     "u": "https://www.youtube.com/watch?v=jCo2MMcx5l0",
+     "d": "2026-12-05",
+     "s": "Patreon: Twitch: Music: #overclocking #AMD #AM5 #X870E #Asrock #Ryzen"
+    },
+    {
+     "k": "ludEXBjwtig",
+     "t": "Sapphire Nitro+ X870EA Phantom Link BIOS walkthrough/review.",
+     "u": "https://www.youtube.com/watch?v=ludEXBjwtig",
+     "d": "2026-12-04",
+     "s": "Patreon: Twitch(mainly gaming streams): Bandcamp: My FPS game: Bluesky: #overclocking #AMD #Ryzen #x870e #motherboard #AM5 #Sapphire"
+    },
     {
      "k": "CcglbGpcIGI",
      "t": "This Ryzen 5 9600X runs DDR5-8500 CL36! on a Gigabyte B850M Force",
@@ -3497,13 +3518,6 @@
      "k": "-eCzbbx8-Gg",
      "t": "Testing a Sapphire AM5 motherboard for the first time! // 9950X3D2 on Sapphire X870EA Nitro+",
      "u": "https://www.youtube.com/watch?v=-eCzbbx8-Gg",
-     "d": "2026-11-30",
-     "s": "Patreon: Twitch: Music: #overclocking #AMD #AM5 #X870E #Sapphire #Ryzen"
-    },
-    {
-     "k": "dL9C6yb5QkM",
-     "t": "Testing a Sapphire AM5 motherboard for the first time! // 9950X3D2 on Sapphire X870EA Nitro+",
-     "u": "https://www.youtube.com/watch?v=dL9C6yb5QkM",
      "d": "2026-11-30",
      "s": "Patreon: Twitch: Music: #overclocking #AMD #AM5 #X870E #Sapphire #Ryzen"
     },
@@ -3576,23 +3590,9 @@
      "u": "https://www.youtube.com/watch?v=g-i1ehYXhWk",
      "d": "2026-10-22",
      "s": "Patreon: My game: Twitch: Music: #AMD #9850x3d #Ryzen #Nvidia #rtx3080ti"
-    },
-    {
-     "k": "7PdUu27aGPQ",
-     "t": "Ryzen 7 9850X3D + Crosshair X870E Apex RAM testing",
-     "u": "https://www.youtube.com/watch?v=7PdUu27aGPQ",
-     "d": "2026-10-18",
-     "s": "Patreon: My game: Twitch: Music: #AMD #9850x3d #Ryzen"
-    },
-    {
-     "k": "y4imPF2XHGg",
-     "t": "RTX 5080 3Dmark Vantage benching",
-     "u": "https://www.youtube.com/watch?v=y4imPF2XHGg",
-     "d": "2026-10-17",
-     "s": "Patreon: My game: Twitch: Music: #AMD #Nvidia #RTX5080 #9950X3D2 #Ryzen"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "sth": {
    "items": [
@@ -3702,10 +3702,17 @@
      "s": "We finally found a dream server for $495. I have wanted the Dell EMC VEP4600 for years, and one popped up on eBay with a 16-core Intel Xeon…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "geerling": {
    "items": [
+    {
+     "k": "d2FmeQkUqtc",
+     "t": "Sam Altman doesn't like my new server",
+     "u": "https://www.youtube.com/watch?v=d2FmeQkUqtc",
+     "d": "2026-12-04",
+     "s": "Check out ALL things AI at Micro Center: Build Out YOUR Ubiquiti Network: Shop Micro Center’s Combo Builder: Visit Micro Center News: Parts…"
+    },
     {
      "k": "fWXB5u4lXk0",
      "t": "I'm giving the whole Internet a good time",
@@ -3803,20 +3810,13 @@
      "u": "https://www.youtube.com/watch?v=_--JjauL19A",
      "d": "2026-07-31",
      "s": "All it takes is fixing a few design flaws. Mentioned in this video (some links are affiliate links): - Generic OCP 25G Thunderbolt Adapter:…"
-    },
-    {
-     "k": "53AkaYvw63U",
-     "t": "This was never a good deal.",
-     "u": "https://www.youtube.com/watch?v=53AkaYvw63U",
-     "d": "2026-07-29",
-     "s": "It's getting crazy out there. Referenced in this video: - Tweet that kicked off my discussion: - Micro Center Pi 4 1GB for $35: - Micro…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "techinsights": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "geekerwan": {
    "items": [
@@ -3926,15 +3926,15 @@
      "s": "Mac打游戏曾经是个会被广大网友嘲笑的话题，但经过6年的努力，如今在Mac上转译游戏的软件栈已经相当成熟，自研芯片的性能也今非昔比。所以今天我们决定，通过将近300款游戏的实测，来深入了解一下，2026年，在Mac上打游戏到底是个什么样的体验………"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "electronupdate": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "zeloof": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "limiting": {
    "items": [
@@ -4002,7 +4002,7 @@
      "s": "In the face of solid state and sodium ion batteries that offer higher energy densities and lower costs, people are wondering if the fully…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "prowse": {
    "items": [
@@ -4112,7 +4112,7 @@
      "s": "Yixiang 314Ah Battery Kit in this video (affiliate link): See specs, certificates, owner reviews and price history for the Yixiang 314Ah…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "offgrid": {
    "items": [
@@ -4222,7 +4222,7 @@
      "s": "Here it is, the brand new V22 JK-Inverter BMS with new active Balancer, Wifi and remote Access. First of all, let me say, that this V22 BMS…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "rosie": {
    "items": [
@@ -4332,7 +4332,7 @@
      "s": "Australia has just installed its 100th community battery! 🔋 These shared batteries store excess solar electricity during the day and…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "jehu": {
    "items": [
@@ -4351,11 +4351,11 @@
      "s": "Our Super Popular #cMax Car Audio Lithium are back in stock"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "knurl": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "mjlorton": {
    "items": [
@@ -4367,7 +4367,7 @@
      "s": "Hello my YT Friends.. I'm back with a rather sad update on my Brother. However I AM back, and that means.. Going forward I'm hoping to get…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "idocars": {
    "items": [
@@ -4477,7 +4477,7 @@
      "s": "WELCOME TO THE TOYOTA V35A SAGA. I'm your host Eric and THIS, is the third V35A I've now torn down. The V35A is the 3.4L Twin Turbo V6 in…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "damien": {
    "items": [
@@ -4587,10 +4587,17 @@
      "s": "Back to the Volvo Vee70 at last! Openinverter Wiki Start page: Don't forget to subscribe and leave a like and please consider supporting me…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "engexp": {
    "items": [
+    {
+     "k": "guLLOHkn4lo",
+     "t": "SuperTurbo – The Ultimate Evolution of the Turbocharger?",
+     "u": "https://www.youtube.com/watch?v=guLLOHkn4lo",
+     "d": "2026-12-04",
+     "s": "Combining a Turbocharger, Supercharger, and Turbo-Compounder! Check out the SecureContact AW - Sponsored by Continental A SuperTurbo is a…"
+    },
     {
      "k": "yKgox6ZKRJk",
      "t": "No, The Tesla Roadster Won’t Refill Its Air Tanks (Bet)",
@@ -4688,16 +4695,9 @@
      "u": "https://www.youtube.com/watch?v=n97m8S3jSKI",
      "d": "2026-06-19",
      "s": "It’s not just short strokes and desmodromic valves, Ducati has another secret to high RPM! Subscribe to Engineering Explained for more…"
-    },
-    {
-     "k": "A3zTGGLV_YY",
-     "t": "4 Problems With Direct Injection Engines",
-     "u": "https://www.youtube.com/shorts/A3zTGGLV_YY",
-     "d": "2026-06-12",
-     "s": "The single biggest technology change to gasoline combustion engines over the past 50 years is arguably direct fuel injection, and…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "rich": {
    "items": [
@@ -4807,19 +4807,19 @@
      "s": "Use Code: RICH17OFF – 17% Off (works on both the official website and Amazon) Hashtag: #plaud Official Website: Amazon: I traded my iPhone…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "egarage": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "dala": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "ingineerix": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "carcarenut": {
    "items": [
@@ -4929,7 +4929,7 @@
      "s": "We take a look at a 2004 Lexus RX330 which the owners are sure that the \"other shop\" caused the problems that it has. This is actually…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "d4a": {
    "items": [
@@ -5039,7 +5039,7 @@
      "s": "Support the channel by shopping through this link: Become a member: Patreon: Something that we’ll be seeing more of in the future are…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "utg": {
    "items": [
@@ -5149,7 +5149,7 @@
      "s": "Several months ago we purchased the cheapest 5.7 Hemi that Marketplace had to offer. Only $200 bucks from injector to oil pan.. Since then…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "southmain": {
    "items": [
@@ -5259,7 +5259,7 @@
      "s": "In this video, I’m working on a customer’s 2011 Toyota Matrix that was brought in because it smells like gas. Seems straightforward…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "pinehollow": {
    "items": [
@@ -5369,16 +5369,30 @@
      "s": "While we wait for replacement brake parts to repair the dragging caliper on this 1993 Cadillac Sedan DeVille, let's Diagnose why the Front…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "vgg": {
    "items": [
+    {
+     "k": "GEfVF68_E6k",
+     "t": "BARN FIND Olds Cutlass HIDDEN 30 YEARS! Will It RUN AND DRIVE?",
+     "u": "https://www.youtube.com/watch?v=GEfVF68_E6k",
+     "d": "2026-12-04",
+     "s": "This 1970 Oldsmobile Cutlass supreme has been abandoned and parked in a pole barn for 30+ years. After being moved to different storage…"
+    },
+    {
+     "k": "LWex0a9-lKA",
+     "t": "How to paint your wheels THE EASY WAY! #vicegripgarage #originaldriveithomechannel",
+     "u": "https://www.youtube.com/shorts/LWex0a9-lKA",
+     "d": "2026-12-04",
+     "s": ""
+    },
     {
      "k": "PbrWXfDDLOQ",
      "t": "stripping a corvette  BY HAND #vicegripgarage #corvette #originaldriveithomechannel",
      "u": "https://www.youtube.com/shorts/PbrWXfDDLOQ",
      "d": "2026-12-03",
-     "s": ""
+     "s": "Gutting this corvette to harvest the engine and transmission!"
     },
     {
      "k": "9OHROFw8_ow",
@@ -5463,26 +5477,19 @@
      "u": "https://www.youtube.com/watch?v=lTr1u8NeUp4",
      "d": "2026-11-13",
      "s": "A guy bought, sight unseen, a 1983 Chevrolet Big Block Blazer. Will it run and drive after sitting for many years? FIND OFFICIAL CLOTHING,…"
-    },
-    {
-     "k": "w7Wc1FClm6Q",
-     "t": "4,000+ MILES? Grand Canyon To Great Smokey Mountains! PLUS Duct Tape '26!",
-     "u": "https://www.youtube.com/watch?v=w7Wc1FClm6Q",
-     "d": "2026-11-11",
-     "s": "On this episode, we finish up Duct Tape Drags at Firebird Motorsports Park in Arizona! Burnouts, drag racing and more! Then, my wife…"
-    },
-    {
-     "k": "uRETwESUQA4",
-     "t": "Will The Liberty Chevelle Survive The East Coast Drag And Drive? Can't Believe I'M GIVING IT AWAY!",
-     "u": "https://www.youtube.com/watch?v=uRETwESUQA4",
-     "d": "2026-11-06",
-     "s": "These are the final legs of the 4D Drag and Drive event on the East Coast with Tony Angelo and Friends. Will this 10 second street muscle…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "motline": {
    "items": [
+    {
+     "k": "ivgT6ZpACKs",
+     "t": "그 잘나가던 G80 끝날수도.. (더 싸고 승차감도 좋네)",
+     "u": "https://www.youtube.com/watch?v=ivgT6ZpACKs",
+     "d": "2026-12-04",
+     "s": "#렉서스es350e #렉서스es #렉서스es500e #렉서스es300h #제네시스g80 #g80e #g80전기차 📌모두의리뷰 참여신청 및 광고문의 메일 mot.review@gmail.com 신청URL"
+    },
     {
      "k": "NV03wwSKwuU",
      "t": "이게 바로 1등의 품격.. 그런데 가격까지 동결;;; 많~~이 팔리겠다!!",
@@ -5580,19 +5587,19 @@
      "u": "https://www.youtube.com/shorts/giRVTLfki9A",
      "d": "2026-11-26",
      "s": ""
-    },
-    {
-     "k": "9sA6OKWkqOg",
-     "t": "현대 순정 내비 쓰다, 테슬라 순정 내비 써보니ㅋㅋㅋㅋㅋ",
-     "u": "https://www.youtube.com/shorts/9sA6OKWkqOg",
-     "d": "2026-11-26",
-     "s": ""
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "wooppa": {
    "items": [
+    {
+     "k": "z7Z9r5_gYpQ",
+     "t": "FSD 막으면 해결되나요? 테슬라 국내 10만 대 돌파, 모델 Y가 아직도 싸서 잘 팔린다고 보세요?",
+     "u": "https://www.youtube.com/watch?v=z7Z9r5_gYpQ",
+     "d": "2026-12-04",
+     "s": "5천만 원대에서 모델 Y 대신 고른다면, 여러분은 어떤 차를 사시겠어요? 🚗 우파가 직접 운영하는 차맵에서 상담받아 보세요 신차 출고 원스톱 플랫폼 차맵 : 안녕하세요 자동차 유튜버 우파TV입니다. 오늘 준비한 영상은 11월 수입차 판매량입니다!…"
+    },
     {
      "k": "vThBywHbLOU",
      "t": "\"27년형 테슬라 모델 Y 리무진 공개!!\" 실내 컬러 역대급입니다...",
@@ -5690,16 +5697,9 @@
      "u": "https://www.youtube.com/watch?v=AkRYqa9OS6w",
      "d": "2026-11-26",
      "s": "아직도 안 챙기셨어요? 288만원 가만히 두면 손해!💸 놓치고 있는 내 지원금 확인 👉 전화 한 통으로 받을 수 있는 최대 288만원 지원금 약정 지났는데 그냥 두면 한 푼도 못 받고 손해입니다. (인터넷TV 52 + 정수기 30 + 휴대폰…"
-    },
-    {
-     "k": "Ktg65gUa4bE",
-     "t": "\"1억 미니밴 끝판왕을 찾아라!\" 알파드 VS 카니발 VS V클래스 내 돈으로 딱 한 대만 산다면?",
-     "u": "https://www.youtube.com/watch?v=Ktg65gUa4bE",
-     "d": "2026-11-25",
-     "s": "카니발 VS 알파드 VS V클래스 여러분이라면 어느 차 2열에 타고 싶으세요? 🚗 우파가 직접 운영하는 차맵에서 상담받아 보세요 신차 출고 원스톱 플랫폼 차맵 : 안녕하세요 자동차 유튜버 우파TV입니다. 오늘 준비한 영상은 MPV 3대장 비교…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "skyentific": {
    "items": [
@@ -5746,7 +5746,7 @@
      "s": "EtherCAT is better than CAN-bus for robotics. In this video I have tested the EtherCAT, to understand how to use it and to compare it with…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "bruton": {
    "items": [
@@ -5821,7 +5821,7 @@
      "s": "Ad: Check out PCBWay for all your project needs! Get $10 off orders over $30 with code: PCBWay-JamesBruton-10 - I built a One-Ball…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "csi": {
    "items": [
@@ -5847,10 +5847,17 @@
      "s": "🔐 Get 20% off DeleteMe by going to and use code \"CSIstarbase\" to protect your privacy! 🙌 In Part 4 of the Stage Zero 2.0 series, now that…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "everyday": {
    "items": [
+    {
+     "k": "TsjE6C8BlRw",
+     "t": "Are Mirrors In Space A Good Idea?",
+     "u": "https://www.youtube.com/watch?v=TsjE6C8BlRw",
+     "d": "2026-12-04",
+     "s": "Are mirrors in space a good idea? I visited Reflect Orbital and checked out what they're working on to try and figure out if it's legit, or…"
+    },
     {
      "k": "BgSbuXmNZhc",
      "t": "Watch sound bend light as #Starship’s Super Heavy B22 comes back through the atmosphere from space!",
@@ -5948,16 +5955,9 @@
      "u": "https://www.youtube.com/watch?v=nUlUa2zJXh4",
      "d": "2026-08-28",
      "s": "The Nancy Grace Roman Space Telescope is NASA’s incredible new flagship space telescope that will help humanity unlock even more knowledge…"
-    },
-    {
-     "k": "FQpSAWGgL7k",
-     "t": "Inside Starlab, a MASSIVE commercial Space Station!",
-     "u": "https://www.youtube.com/watch?v=FQpSAWGgL7k",
-     "d": "2026-08-14",
-     "s": "Have you ever wondered what will replace the International Space Station once it's de-orbited? Well, I sure have, and I've wondered what…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "manley": {
    "items": [
@@ -6067,10 +6067,24 @@
      "s": "Follow me on Twitter for more updates: I have a discord server where I regularly turn up: If you really like what I do you can support me…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "nsf": {
    "items": [
+    {
+     "k": "u4MxuMttyT4",
+     "t": "Florida Starship - You'll Thank Me When? - The Flame Trench",
+     "u": "https://www.youtube.com/watch?v=u4MxuMttyT4",
+     "d": "2026-12-05",
+     "s": "Join us for episode 120 of \"The Flame Trench\" 🔗 NSF Store: ⚡ Become a member of NSF's channel for exclusive discord access, fast turnaround…"
+    },
+    {
+     "k": "95gIKH_Bk4A",
+     "t": "SpaceX Launches Falcon 9 with CHORUS & Others",
+     "u": "https://www.youtube.com/watch?v=95gIKH_Bk4A",
+     "d": "2026-12-04",
+     "s": "CHORUS is MDA's next-generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5…"
+    },
     {
      "k": "nFb5gVsoAws",
      "t": "Overlapping Launch Campaigns for Starship - Starbase Summary",
@@ -6086,25 +6100,11 @@
      "s": "⚡ Become a member of NSF's channel for exclusive discord access, fast turnaround clips, and other exclusive benefits. Your support helps us…"
     },
     {
-     "k": "u4MxuMttyT4",
-     "t": "Florida Starship - You'll Thank Me When? - The Flame Trench",
-     "u": "https://www.youtube.com/watch?v=u4MxuMttyT4",
-     "d": "2026-12-03",
-     "s": "Join us for episode 120 of \"The Flame Trench\" 🔗 NSF Store: ⚡ Become a member of NSF's channel for exclusive discord access, fast turnaround…"
-    },
-    {
      "k": "x_rFxgcgM6U",
      "t": "Starship Flight 16 May Slip to 2027, plus Two Raptors RUD! | Starship Update",
      "u": "https://www.youtube.com/watch?v=x_rFxgcgM6U",
      "d": "2026-12-03",
      "s": "In this week’s Starship Update, we look at the status of Flight 16 as Booster 23 and Ship 43 continue their testing campaigns and the…"
-    },
-    {
-     "k": "95gIKH_Bk4A",
-     "t": "SpaceX Launches Falcon 9 with CHORUS & Others",
-     "u": "https://www.youtube.com/watch?v=95gIKH_Bk4A",
-     "d": "2026-12-02",
-     "s": "Launch Window: Friday December 4 - 7:55 AM to 8:24 AM Eastern ⚡ Become a member of NASASpaceflight's channel for exclusive discord access,…"
     },
     {
      "k": "LbGnePTEt0o",
@@ -6177,7 +6177,7 @@
      "s": "⚡ Become a member of NSF's channel for exclusive discord access, fast turnaround clips, and other exclusive benefits. Your support helps us…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "curiousdroid": {
    "items": [
@@ -6217,7 +6217,7 @@
      "s": "Get the copy of The 4 — Illustrated survival Guide with a special discount: - Use my Promo Code: DROID4BOOK Our latest moon missions are…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "cee": {
    "items": [
@@ -6327,10 +6327,17 @@
      "s": "Machining setups can eat up a LOT of time. So we made our own solution... a set of heavy duty chain clamp vices 🛠️ Built to speed up…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "torque": {
    "items": [
+    {
+     "k": "e8Z0EbC1QkY",
+     "t": "Harbor Freight's Quietly Ruining ICON & People are Pissed",
+     "u": "https://www.youtube.com/watch?v=e8Z0EbC1QkY",
+     "d": "2026-12-04",
+     "s": "If you'd like to support the channel here are our LIFETIME OF RANKINGS: We do not accept any tools shown on the channel from any brand, nor…"
+    },
     {
      "k": "d2SAZi8vhR8",
      "t": "Restoring $8,500 RAD Gun we bought for $100",
@@ -6428,16 +6435,9 @@
      "u": "https://www.youtube.com/watch?v=WiQiPFEy-b4",
      "d": "2026-09-04",
      "s": "LIFETIME OF RANKINGS: Bit set we use: Long bits we like: Who wins when it comes to the spins, spinning screws that is - between Philips,…"
-    },
-    {
-     "k": "SB3D4_0_mdU",
-     "t": "New Snap-On & Harbor Freight Impacts Confuse & Impress",
-     "u": "https://www.youtube.com/watch?v=SB3D4_0_mdU",
-     "d": "2026-08-28",
-     "s": "LIFETIME OF RANKINGS: Rotake: HF: Go check out @CountryMileGarage ! Snap-On has a new CT861, it's their CT861AM but IS it new? We scratch…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "engmind": {
    "items": [
@@ -6484,7 +6484,7 @@
      "s": "MOSFET V Transistors Try Brilliant 👉 Plus our viewers 20% off an annual Premium subscription. Learn the key differences between MOSFETs,…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "makoi": {
    "items": [
@@ -6496,7 +6496,7 @@
      "s": "When I started at sea, staying in touch with home meant waiting for letters to arrive and standing in long queues for expensive, short…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "abom": {
    "items": [
@@ -6606,7 +6606,7 @@
      "s": "The Abom79 bottle opener, now available on our website Abom79.com I’m currently machining a batch of these to offer up to anyone who may be…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "tony": {
    "items": [
@@ -6618,7 +6618,7 @@
      "s": "Stake Pointer? Post Tool? Did I really need one? Let's find out together! If you'd like to check out Matthias' dowel maker:"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "fenner": {
    "items": [
@@ -6728,7 +6728,7 @@
      "s": "Nonagon Part two set up and mill the nine sides of the hub used in a wind spinner project for our customer. The K&T comes in handy and the…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "fielding": {
    "items": [
@@ -6789,7 +6789,7 @@
      "s": "This work was supported by the Alfred P. Sloan Foundation, enhancing public understanding of science and technology in the modern era, in…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "jayfix": {
    "items": [
@@ -6899,7 +6899,7 @@
      "s": "In this week's episode of Jay Fixes Stuff, we tackle a Generac inverter generator that won't start, along with lots of other issues. Chaos…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "ave": {
    "items": [
@@ -7009,7 +7009,7 @@
      "s": "Order here"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "htr": {
    "items": [
@@ -7042,7 +7042,7 @@
      "s": "This restoration is on a 1950s Model 414 Senior Spot light made by Mole Richardson Inc. of Hollywood, CA, USA. I found this light at an…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "mymech": {
    "items": [
@@ -7054,7 +7054,7 @@
      "s": "In this video, I'm completely disassembling the engine from the Datsun 240Z. The engine revealed quite a lot of secrets. A lot of hidden…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "signalpath": {
    "items": [
@@ -7143,11 +7143,11 @@
      "s": "In this special episode Shahriar presents his collaboration with Mark Rober: I Stole a Car Using a Baby Monitor Shahriar helped the…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "carlson": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "marcoreps": {
    "items": [
@@ -7159,7 +7159,7 @@
      "s": "Get high quality PCBs or fast prototypes from 10$ Coupon Code: PCBWay-MarcoReps10 Antihydrogen cameras Moar from me Visualizations made…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "defpom": {
    "items": [
@@ -7269,11 +7269,11 @@
      "s": "I test out the NEW Miniware AirGo 140 Portable Hot Air Station using a 100W and then a 140W PD3.1 power supply, and compare it to similar…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "baruch": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "usagi": {
    "items": [
@@ -7383,7 +7383,7 @@
      "s": "You know what would be cool as heck? If I could FTP Auger Electron Spectroscope files from my PDP-11/44 to my modern desktop over my local…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "tangents": {
    "items": [
@@ -7437,7 +7437,7 @@
      "s": "Reading particular old IDE hard drives can be tricky. This is because newer controllers don't support the way they were supposed to be set…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "clickspring": {
    "items": [
@@ -7491,7 +7491,7 @@
      "s": "Hey Folks! Some Straight-Line Engine guilloche fun, share this one with someone you think might enjoy it and do please enjoy! Cheers,…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "wristwatch": {
    "items": [
@@ -7601,11 +7601,11 @@
      "s": "Setting lever: screw or pusher? Universal Genève chose... #watches #watchmaking #watchrepair"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "rgme": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "crd": {
    "items": [
@@ -7624,7 +7624,7 @@
      "s": "Support me on Patreon: Tip me: COMSEC lectures: Chapters: 0:00:00 Preamble 0:06:55 Introducing the IBM EMR-AT 0:09:09 The IBM AT 0:14:34…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "lgr": {
    "items": [
@@ -7720,7 +7720,7 @@
      "s": "This ain't just any old beige 486 computer, this has an active matrix monochrome screen! One of only a handful of laptops that ever had…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "8bitguy": {
    "items": [
@@ -7746,7 +7746,7 @@
      "s": "Support The 8-Bit Guy on Patreon: Visit my website: Link to the video splitter device on Github: Purchase one of the splitters from Joe…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "adrian": {
    "items": [
@@ -7856,7 +7856,7 @@
      "s": "Using just a cable, you can use unmodified NES and SNES controllers on a stock and unmodified Apple II. 0:00 Intro 5:31 How NES controllers…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "mvg": {
    "items": [
@@ -7966,15 +7966,15 @@
      "s": "By the late 80's, the Amiga was decimated by software piracy and many publishers looked for new and innovative ways to provide Anti-Piracy…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "noel": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "madlemon": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "xraytonyb": {
    "items": [
@@ -8084,7 +8084,7 @@
      "s": ""
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "gadgetuk": {
    "items": [
@@ -8194,10 +8194,17 @@
      "s": "Completing the build of my MiSTer! Thanks to Lee Smith's Workshop for the amazing case he sold me! And thanks to him for throwing in the IO…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "fran": {
    "items": [
+    {
+     "k": "ex6bzQgH8gc",
+     "t": "Dinosaur Divorce, Hello Mercury, Measles Gone Wild, And Much More!",
+     "u": "https://www.youtube.com/watch?v=ex6bzQgH8gc",
+     "d": "2026-12-04",
+     "s": "Time for the Science News for November 29, 2026. Enjoy! Join Team FranLab!!!! Become a patron and help support my YouTube Channel on…"
+    },
     {
      "k": "1I8ZJPnaKzg",
      "t": "Mushrooms!",
@@ -8295,16 +8302,9 @@
      "u": "https://www.youtube.com/watch?v=Pz5BPnc36K4",
      "d": "2026-11-17",
      "s": "The end to a many years long saga for the mighty United States. The SS United States Leaves Philadelphia - The United States Is Not Stuck…"
-    },
-    {
-     "k": "Qs0jlXXuXDE",
-     "t": "They Flippin' Caught It!",
-     "u": "https://www.youtube.com/watch?v=Qs0jlXXuXDE",
-     "d": "2026-11-15",
-     "s": "Very impressive. You have to give them that. Join Team FranLab!!!! Become a patron and help support my YouTube Channel on Patreon! Pro Tip:…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "mattbrown": {
    "items": [
@@ -8365,15 +8365,15 @@
      "s": "USRP/libuhd OOK demodulation in C++ uhd-signal-fun repo: RF Wireless World pages: Cheap Knock Off B200: IoT Hacking Trainings: Come join us…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "stacksmashing": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "joegrand": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "liveoverflow": {
    "items": [
@@ -8483,7 +8483,7 @@
      "s": "Remote code execution on the OpenAI community forum allowed them to access OAuth and potentially take over any ChatGPT account logged in. 🔗…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "oflynn": {
    "items": [
@@ -8495,7 +8495,7 @@
      "s": "July 19th - Waterbombers on Mooseland Fire. NOTE: Squelch is ON, so no audio will come through unless a signal is received (no 'radio…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "flashback": {
    "items": [
@@ -8507,7 +8507,7 @@
      "s": "We have been quiet, but we have not forgotten you. We're back, and with us we bring our flagship Hunting Zero-Days in Embedded Devices…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "lowlevel": {
    "items": [
@@ -8617,11 +8617,11 @@
      "s": "Get threat intel for your whole team 👉 🏫 MY COURSES Sign-up for my FREE Reverse Engineering Course: 🎙️PODCAST Get in depth breakdowns of…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "scanlime": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "kamkar": {
    "items": [
@@ -8633,10 +8633,17 @@
      "s": ""
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "hackaday_yt": {
    "items": [
+    {
+     "k": "IlOrjfRJfQs",
+     "t": "Ep 397: Polymaths, Packets, and Pocketwatches",
+     "u": "https://www.youtube.com/watch?v=IlOrjfRJfQs",
+     "d": "2026-12-04",
+     "s": "It's a chilly December night on the rainy edge of Western Europe, as Elliot is joined by Jenny List for a look at the week in Hackaday. We…"
+    },
     {
      "k": "mo21sJNZvFk",
      "t": "Ep 396: Robot Hands, The Inner Life of Mechanical Watches, and the Truth about 3D Scanning",
@@ -8734,16 +8741,9 @@
      "u": "https://www.youtube.com/watch?v=KxQ4cI_tYEU",
      "d": "2026-11-08",
      "s": "What changes when a web UI ships on a device instead of a server, from hardware-owned state to memory and CPU limits, and why the trade is…"
-    },
-    {
-     "k": "QcHnc027RgA",
-     "t": "The Road to DOOM on an FPGA: Building a Soft-Logic Computer with Open Source Tools",
-     "u": "https://www.youtube.com/watch?v=QcHnc027RgA",
-     "d": "2026-11-08",
-     "s": "Building a computer on a blank FPGA fabric to run DOOM, using the same Hazard3 RISC-V core found in the Raspberry Pi RP2350. Covers SDRAM,…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "defcon": {
    "items": [
@@ -8853,7 +8853,7 @@
      "s": "From time to time I take another pass at WMI to see if there's anything left in it that hasn't been picked over. For most of the last…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "appliedsci": {
    "items": [
@@ -8886,7 +8886,7 @@
      "s": "Telonic instruments ( UK) : Product page : User manual :"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "breakingtaps": {
    "items": [
@@ -8947,10 +8947,17 @@
      "s": "I made my own microprocessor, and want to tell you all about it. Want a BTTAPs chip for yourself? 🥰 CONSIDER SUBSCRIBING 🥰 🔬Patreon if…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "mentour": {
    "items": [
+    {
+     "k": "CyyIZUTPuaE",
+     "t": "Aircraft Crashes Into House!!",
+     "u": "https://www.youtube.com/shorts/CyyIZUTPuaE",
+     "d": "2026-12-04",
+     "s": "----------------------------------------------------- If you want to support the work I do on the channel, join my Patreon crew and get…"
+    },
     {
      "k": "NZ-EaOV0T3Y",
      "t": "I’m Going Back Flying.",
@@ -9048,19 +9055,19 @@
      "u": "https://www.youtube.com/shorts/zayZa_vQjFI",
      "d": "2026-10-23",
      "s": "----------------------------------------------------- If you want to support the work I do on the channel, join my Patreon crew and get…"
-    },
-    {
-     "k": "Aqq-rNuX5TA",
-     "t": "This is HUGE for Boeing!!",
-     "u": "https://www.youtube.com/shorts/Aqq-rNuX5TA",
-     "d": "2026-10-21",
-     "s": "----------------------------------------------------- If you want to support the work I do on the channel, join my Patreon crew and get…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "blancolirio": {
    "items": [
+    {
+     "k": "z-OFQ_Naiug",
+     "t": "Time to end the Vmca Demo!",
+     "u": "https://www.youtube.com/watch?v=z-OFQ_Naiug",
+     "d": "2026-12-04",
+     "s": "LINKS: ASN: Flying Eyes 10% OFF: Code BLANCOLIRIO MERCH: PATREON: GEFA Aviation Scholarship: GROUND SCHOOL: Learn The Finer Points! THEME:…"
+    },
     {
      "k": "0S9Z2gZrBxk",
      "t": "NTSB Final Report Kamaka Air C-208 Flap Asymmetry",
@@ -9158,16 +9165,9 @@
      "u": "https://www.youtube.com/shorts/ncIcs3Ui4II",
      "d": "2026-10-20",
      "s": ""
-    },
-    {
-     "k": "BZWNCVUTK60",
-     "t": "N30544 KRHV 17 Oct 2026 Takeoff Engine Failure- Congested City.",
-     "u": "https://www.youtube.com/watch?v=BZWNCVUTK60",
-     "d": "2026-10-19",
-     "s": "LINKS: ASN: ADSB Exch: Flying Eyes 10% OFF: Code BLANCOLIRIO MERCH: PATREON: GEFA Aviation Scholarship: GROUND SCHOOL: Learn The Finer…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "animagraffs": {
    "items": [
@@ -9186,7 +9186,7 @@
      "s": "A detailed breakdown of Nuclear Power, using the AP1000 plant design as our subject model. CREDITS Jacob O'Neal - Research, script,…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "jaredowen": {
    "items": [
@@ -9219,7 +9219,7 @@
      "s": "Have you seen a Spiral Escalator? Come see how they work! Try Brilliant's tutor for free and save 20% off an annual subscription: Watch…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "lesics": {
    "items": [
@@ -9259,7 +9259,7 @@
      "s": "Hello everyone, Please check out our new course on industrial automation, OR Thank you Sabin Mathew"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "learneng": {
    "items": [
@@ -9369,7 +9369,7 @@
      "s": "#Learning_Engineering #Learning_Engineering_Bangla #Learning_Engineering_Institute #Amar_Electric #konok_Kamruzzaman @learningengineering…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "realeng": {
    "items": [
@@ -9458,7 +9458,7 @@
      "s": "Get 60% off some petty revenge: Watch this video ad free on Nebula: Links to everything I do: Get your Real Engineering shirts at: Credits:…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "mould": {
    "items": [
@@ -9568,7 +9568,7 @@
      "s": "Click this link and use the code stevemould to receive 100 free blades with the purchase of your AL13 razor When you combine a bouncy…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "efficient": {
    "items": [
@@ -9601,7 +9601,7 @@
      "s": "Check out to get custom parts delivered in just a few days. ---- On September 9, 2010, a pipeline exploded in a residential neighborhood in…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "primal": {
    "items": [
@@ -9648,7 +9648,7 @@
      "s": "How does a spacecraft know where it is when it’s billions of miles from Earth? For Voyager, the answer was stars, sunlight, and a…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "beneater": {
    "items": [
@@ -9702,7 +9702,7 @@
      "s": "Kits and more: Support these videos on Patreon: or for other ways to support. ------------------ Social media: Website: Twitter: Patreon:…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "andoel": {
    "items": [
@@ -9812,7 +9812,7 @@
      "s": "지난 5월 구글 I/O에서 예고했던 제미나이 3.5 프로가 출시되지 않고 핵심 인재들마저 회사를 떠나면서, 한때 구글의 AI 위기론이 거세게 일었습니다. 하지만 불과 몇 달 뒤인 가을, 구글은 아르곤을 시작으로 카본, 하이드로젠, 네온을 연달아…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "potato": {
    "items": [
@@ -9922,7 +9922,7 @@
      "s": "Forget the data center - the real AI action might be happening in microwatts. Sally Ward-Foxton and Ian Cutress dig into the tiniest AI…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "anastasi": {
    "items": [
@@ -10032,10 +10032,31 @@
      "s": "Buy Anker Prime 160W Charger on US Amazon: Visit the official website to learn more about Ask Me Anker-Thing: #AnkerTech Timestamps: 00:00…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "insiderbiz": {
    "items": [
+    {
+     "k": "MYiGOzBCiuc",
+     "t": "The government is offering children $1,000. So why are so many #TrumpAccounts unclaimed? #investing",
+     "u": "https://www.youtube.com/shorts/MYiGOzBCiuc",
+     "d": "2026-12-05",
+     "s": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and…"
+    },
+    {
+     "k": "4dN302jGCoM",
+     "t": "#AI companies are spending BIG on #ads. But where is all that money going? #marketing #cmoinsider",
+     "u": "https://www.youtube.com/shorts/4dN302jGCoM",
+     "d": "2026-12-04",
+     "s": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and…"
+    },
+    {
+     "k": "g7O7aJcKOxI",
+     "t": "You and your friend are looking at the same Knicks ticket. So why are they totally different prices?",
+     "u": "https://www.youtube.com/shorts/g7O7aJcKOxI",
+     "d": "2026-12-04",
+     "s": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and…"
+    },
     {
      "k": "h8YHDgHAfhI",
      "t": "Warren Buffett's three #investing rules for success. #WarrenBuffett #stocks #personalfinance",
@@ -10119,30 +10140,9 @@
      "u": "https://www.youtube.com/shorts/TAz0CIiPwSM",
      "d": "2026-11-30",
      "s": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and…"
-    },
-    {
-     "k": "78t7VrFCBIM",
-     "t": "How I Survive In NYC Making $2,300 A Month Busking | The Pay Check",
-     "u": "https://www.youtube.com/watch?v=78t7VrFCBIM",
-     "d": "2026-11-30",
-     "s": "Jessica Thompson is a New York City street performer who sings opera in Central Park. She earns an average of $28,800 a year busking, along…"
-    },
-    {
-     "k": "ZQ62PSCCYw4",
-     "t": "How this 25-year-old bought his $465K apartment in Oslo, Norway. #thepaycheck #costofliving",
-     "u": "https://www.youtube.com/shorts/ZQ62PSCCYw4",
-     "d": "2026-11-29",
-     "s": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and…"
-    },
-    {
-     "k": "2QH7N6cJ5Qo",
-     "t": "How Japan Turns Toxic Plants Into 'Miracle Noodles'",
-     "u": "https://www.youtube.com/watch?v=2QH7N6cJ5Qo",
-     "d": "2026-11-29",
-     "s": "Shirataki noodles are made from konjac, a low-calorie, gluten-free food eaten in Japan for more than 1,000 years. In recent years,…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "thoughtemporium": {
    "items": [
@@ -10252,7 +10252,7 @@
      "s": "We worked with PCBway to make this amazing CT scanner from scratch."
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "asml": {
    "items": [
@@ -10334,7 +10334,7 @@
      "s": "Developing a chip from design to mass production is one of the most complex challenges in semiconductor manufacturing. Holistic lithography…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "dieselcreek": {
    "items": [
@@ -10444,11 +10444,11 @@
      "s": "Check Out the Merch Store! Follow me on Instagram & Facebook @dieselcreek #dieselcreek Need a big parts washer for your shop? Check out…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "pytel": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "mustie1": {
    "items": [
@@ -10558,11 +10558,11 @@
      "s": "this is my 1973 Dodge Challenger that was abandoned in a barn for 30 years, it has taken quite a bit to get it road ready over the last…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "toolteardown": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "b1m": {
    "items": [
@@ -10672,10 +10672,17 @@
      "s": "Is New Orleans really 'beyond the point of no return'? Download eSIM io via our link and use code THEB1M20 for 20% off your first plan!…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "buildshow": {
    "items": [
+    {
+     "k": "dzokms6XZoA",
+     "t": "Why This Wall Comes So Far out From the Foundation",
+     "u": "https://www.youtube.com/watch?v=dzokms6XZoA",
+     "d": "2026-12-04",
+     "s": "Discover an innovative approach to continuous exterior insulation as Matt Risinger and Steve Baczek explore a high-performance lake house…"
+    },
     {
      "k": "S_kWQL_o0fM",
      "t": "How to instantly get the best answer to any building question!",
@@ -10773,16 +10780,9 @@
      "u": "https://www.youtube.com/watch?v=zdD0caH5iZE",
      "d": "2026-11-13",
      "s": "Wood or steel? When it comes to supporting massive window walls and large structural openings, choosing the right material can make a huge…"
-    },
-    {
-     "k": "iVNHqGQ3dAM",
-     "t": "WOOD vs. STEEL BEAMS: Which Is Better for Your Home?",
-     "u": "https://www.youtube.com/shorts/iVNHqGQ3dAM",
-     "d": "2026-11-13",
-     "s": "Matt Risinger visits Streamline Custom Builders in Austin, Texas, to explore why they chose engineered Alaskan Yellow Cedar over…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "essentialcraftsman": {
    "items": [
@@ -10892,7 +10892,7 @@
      "s": "BOUGIE - \"Fancy, luxurious, high class, or pretentious\". We learned this word from Brady and for us it refers to '\"Tools we can live…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "ksn_yt": {
    "items": [
@@ -10939,7 +10939,7 @@
      "s": "I devised a simple way to estimate the properties of knife steels using just the publicly published composition. Written version: CATRA…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "alecsteele": {
    "items": [
@@ -11049,10 +11049,17 @@
      "s": "Download Testerup using my link to get $/£10 just for signing up: T-shirts: Discord: Alec's Instagram: Jamie's Instagram: Patreon (nothing…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "myfordboy": {
    "items": [
+    {
+     "k": "m0xqn-iVHCY",
+     "t": "Easy assemble 16mm Scale Wagons.  My Design and Home Built Kit.",
+     "u": "https://www.youtube.com/watch?v=m0xqn-iVHCY",
+     "d": "2026-12-05",
+     "s": "Very quick build model loco wagons. Kit produced at home with xTool laser and creality K2 printer."
+    },
     {
      "k": "gDFH6YYDWxM",
      "t": "Quarry Hunslet. 3d and Machined Loco. Finished Model and Run. Part 3.",
@@ -11150,20 +11157,13 @@
      "u": "https://www.youtube.com/watch?v=QSbviH4QHY0",
      "d": "2026-06-12",
      "s": "Linn Tools: Made in the UK these tools are excellent quality."
-    },
-    {
-     "k": "R0KTHi6qrps",
-     "t": "Tiny Parts. Brazil Coupling Rods. 16mm Scale Locomotive.",
-     "u": "https://www.youtube.com/watch?v=R0KTHi6qrps",
-     "d": "2026-06-05",
-     "s": "Making the coupling rods for Brazil. #makera #Carvera Air"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "minja": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "weissman": {
    "items": [
@@ -11273,7 +11273,7 @@
      "s": "Surely there's no way the world's cheapest gadgets can beat the most expensive... right? Get My Cookbook: Additional Cookbook Options…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "chlebowski": {
    "items": [
@@ -11383,7 +11383,7 @@
      "s": "Everybody knows saffron is expensive...but have you ever wondered what it actually tastes like? It turns out saffron is less about one…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "ragusea": {
    "items": [
@@ -11493,10 +11493,17 @@
      "s": "Thanks to Helix Sleep for sponsoring! Visit to take advantage of their Labor Day Sale and save up to 30% on select mattresses!…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "atk": {
    "items": [
+    {
+     "k": "5JS_kSt6L0A",
+     "t": "For a New Potato Side Dish, Try Potato Kugel | America’s Test Kitchen",
+     "u": "https://www.youtube.com/watch?v=5JS_kSt6L0A",
+     "d": "2026-12-04",
+     "s": "Looking for even more ways to make potatoes? Try our foolproof recipe for this savory cast iron potato kugel. Ashley Moore shows Bridget…"
+    },
     {
      "k": "4U9CWrk1beg",
      "t": "How to Make the Absolute Best Jelly-Filled Doughnuts at Home | America’s Test Kitchen",
@@ -11594,16 +11601,9 @@
      "u": "https://www.youtube.com/watch?v=uBn-PQ7pKf8",
      "d": "2026-11-21",
      "s": "The secret to foolproof mashed potatoes comes down to three crucial decisions: choosing the right potato variety, the cooking method, and…"
-    },
-    {
-     "k": "zQngb7fk_w8",
-     "t": "The Butter Upgrade for More Flavorful Sides",
-     "u": "https://www.youtube.com/shorts/zQngb7fk_w8",
-     "d": "2026-11-20",
-     "s": "Easy to make, browned butter adds rich, nutty flavor and a hint of sweetness to your favorite Thanksgiving sides. Subscribe to America's…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "hoffmann": {
    "items": [
@@ -11713,10 +11713,17 @@
      "s": "Cherry Bones Issue 2 is out now! Grab your copy at: www.cherrybonesmag.com For more on the Philips Baristina: I don't have a tonne to add…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "insiderfood": {
    "items": [
+    {
+     "k": "mvwyg_8i4eg",
+     "t": "Birria-Landia, a food truck in #NYC, sells 4,000 #tacos a day. Here's how they do it. #smallbusiness",
+     "u": "https://www.youtube.com/shorts/mvwyg_8i4eg",
+     "d": "2026-12-04",
+     "s": "------------------------------------------------------ Insider Food is brought to you by Business Insider, a global newsroom covering…"
+    },
     {
      "k": "7v9TuvkOX9U",
      "t": "The NYC Taco Truck Making $10.5 Million A Year | Small Business",
@@ -11814,16 +11821,9 @@
      "u": "https://www.youtube.com/shorts/femRbi0pNrM",
      "d": "2026-07-10",
      "s": "------------------------------------------------------ Insider Food is brought to you by Business Insider, a global newsroom covering…"
-    },
-    {
-     "k": "EQ5JLGHeJ04",
-     "t": "How #America's first fine #dining #restaurant continues to evolve while honoring its historic roots",
-     "u": "https://www.youtube.com/shorts/EQ5JLGHeJ04",
-     "d": "2026-07-09",
-     "s": "------------------------------------------------------ Insider Food is brought to you by Business Insider, a global newsroom covering…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "chemconf": {
    "items": [
@@ -11933,7 +11933,7 @@
      "s": "Adult acne can stick around well beyond your teenage years. From its four major drivers to why adult skin needs a gentler treatment…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "directorpi": {
    "items": [
@@ -12043,7 +12043,7 @@
      "s": ""
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "tanner": {
    "items": [
@@ -12153,7 +12153,7 @@
      "s": "I was reported to the police for filming in this town. Now we’re inviting you in. Book your visit: Full disclosure: STOW is my own brand.…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "leconte": {
    "items": [
@@ -12263,7 +12263,7 @@
      "s": "👉 WHAT I AM WEARING: Jewelry: 👀 SEEN OR MENTIONED IN THIS VIDEO: - My video on jeans for each body type: - New to the channel? Start with…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "banner": {
    "items": [
@@ -12352,7 +12352,7 @@
      "s": "⤠ HOW TO SUPPORT ⤟ ♥️ PATREON for exclusive behind-the-scenes content! ⚝ NEBULA to see these videos ad- and sponsorship-free, + Original…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "weartesters": {
    "items": [
@@ -12462,10 +12462,17 @@
      "s": "Hey Guys! Today we take a detailed look and review at the Air Jordan 15 SP Black Pack. Since Apparel: Buy at StockX: Buy at GOAT: Release…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "boraclaire": {
    "items": [
+    {
+     "k": "Up0JI18bSUE",
+     "t": "✅요즘 잘하는 SPA브랜드들‼️그중에 꼭 봐야할 옷들만 정리가 되네? 명품급 발견😱",
+     "u": "https://www.youtube.com/watch?v=Up0JI18bSUE",
+     "d": "2026-12-05",
+     "s": "반가워요 여러분!!🤗 오늘은 브랜드별 1등 잠실 롯데월드몰 편~~🔥 보끌 마음대로 SPA 브랜드별 1등템들을 뽑아 봤어요🥰 가격과 품질 깐깐히 기준 삼고 골라 보았답니다! 그럼 오늘도 채널~고정💘 ✧･ﾟ *✧･ﾟ *✧:*✧*:✧*ﾟ･✧*ﾟ･✧…"
+    },
     {
      "k": "Hbk-FVx9taY",
      "t": "✅요즘, 가장 핫한 패딩은⁉️브랜드별 8개 실착리뷰⭐️",
@@ -12563,19 +12570,19 @@
      "u": "https://www.youtube.com/shorts/As0TVtvUJ5c",
      "d": "2026-11-11",
      "s": "🛒[제품정보] ☑️경량 패딩 ✔휠라 *위 링크에서 제가 추천하는 제품을 구매하면 일정액의 수수료를 받습니다. #경량패딩 #겨울아우터 #아우터경향 편집: 유주 ================================== 💌비즈니스 문의…"
-    },
-    {
-     "k": "N15ZLTGum5c",
-     "t": "올겨울 뜨는 패딩‼️",
-     "u": "https://www.youtube.com/shorts/N15ZLTGum5c",
-     "d": "2026-11-10",
-     "s": "👕[착장정보] ✔상의:[에리얼카럽] ✔목걸이 : [에리얼카럽] ✔하의:[르바] 🛒[제품정보] ☑️퍼 트리밍 패딩 ✔시티브리즈 ☑️컬러패딩 ✔시티브리즈 *위 링크에서 제가 추천하는 제품을 구매하면 일정액의 수수료를 받습니다. #패딩추천 #겨울아우터…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "soshin": {
    "items": [
+    {
+     "k": "pBBYmx6e44A",
+     "t": "간만에 꾸꾸하려는데 뭐 입을지 막막할 때💌 겨울 연말룩·하객룩·데이트룩 완결편🎄",
+     "u": "https://www.youtube.com/watch?v=pBBYmx6e44A",
+     "d": "2026-12-04",
+     "s": "#룩북 #겨울코디 #데이트룩 #연말룩 #크리스마스#겨울룩북 #겨울데이트룩 #겨울하객룩 #여자겨울코디 인트로 0:00 룩1 00:11 레이스 울 니트 슬리브리스 - 블랙 윈터 핀턱 울 반바지 - 블랙(S) 로디 골드버튼 울 트위드 자켓 (울 50) -…"
+    },
     {
      "k": "XFrH9U8RI5w",
      "t": "겨울이너 티, 진짜 예쁜 것만 4가지🤎 여리한 기본티 추천 #겨울패션 #Shorts #데일리룩 #룩북",
@@ -12673,20 +12680,13 @@
      "u": "https://www.youtube.com/watch?v=S3P0XzICqS0",
      "d": "2026-11-06",
      "s": "#겨울출근룩 #출근룩 #겨울패션 #직장인 #하객룩 #패딩 #겨울코디 #코트추천 온도 봤지..? 🥶 이제 진짜 겨울패션 시작이야. 매일 아침 추위와 싸워야 하는 우리 직장인들을 위해 11월 내내 돌려입기 좋은 직장인 겨울 출근룩 준비해봤엉 🤎…"
-    },
-    {
-     "k": "Od4FF1dttDk",
-     "t": "패딩 안어울려 인간의 겨울코디 추천 BEST 3❄️  #겨울패션 #쇼츠 #룩북 #겨울출근룩",
-     "u": "https://www.youtube.com/shorts/Od4FF1dttDk",
-     "d": "2026-11-05",
-     "s": "#패딩 #겨울코디 #겨울패션 #겨울코디추천 #룩북 #출근룩 #무스탕 #출근룩 #직장인"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "opexity": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "bardwell": {
    "items": [
@@ -12796,7 +12796,7 @@
      "s": "LiberNovo Black Friday Sale — The best deal of the year is here! The more you invest in comfort, the more we give back. Omni from $609 USD…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "nikkei_yt": {
    "items": [
@@ -12906,7 +12906,7 @@
      "s": "▽光電融合解説の前編はこちら…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "ifixit_web": {
    "items": [
@@ -12953,10 +12953,17 @@
      "s": ""
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "lensrentals": {
    "items": [
+    {
+     "k": "https://www.lensrentals.com/blog/2026/12/top-products-2026/",
+     "t": "Top Gear of 2026",
+     "u": "https://www.lensrentals.com/blog/2026/12/top-products-2026/",
+     "d": "2026-12-04",
+     "s": "It's that time of year where we dig into the data and see which of the thousands of products in our catalog stand above the rest. We…"
+    },
     {
      "k": "https://www.lensrentals.com/blog/2026/09/one-piece-shot-practical-here-is-what-that-cost-and-why-it-worked/",
      "t": "One Piece Shot Practical. Here Is What That Cost, and Why It Worked.",
@@ -12979,7 +12986,7 @@
      "s": "For Denver-based commercial director Jill Coats, a great advertisement should never actually feel like one. Over the past decade, she has…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "zeptobars": {
    "items": [
@@ -13005,117 +13012,117 @@
      "s": "Die size 5906x3425 µm."
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "fritz": {
    "items": [
     {
-     "k": "tag:flickr.com,2005:/photo/55688297147",
-     "t": "Gil Scott.",
-     "u": "https://live.staticflickr.com/65535/55688297147_f7ab00189e_b.jpg",
-     "d": "2026-12-04",
-     "s": ""
-    },
-    {
-     "k": "tag:flickr.com,2005:/photo/55688298742",
-     "t": "Yellowstone National Park",
-     "u": "https://live.staticflickr.com/65535/55688298742_b9980cb65e_b.jpg",
-     "d": "2026-12-04",
-     "s": ""
-    },
-    {
-     "k": "tag:flickr.com,2005:/photo/55688299392",
+     "k": "tag:flickr.com,2005:/photo/55689633517",
      "t": "",
-     "u": "https://live.staticflickr.com/65535/55688299392_ed5001496b_b.jpg",
-     "d": "2026-12-04",
+     "u": "https://live.staticflickr.com/65535/55689633517_0d86d7f7ab_b.jpg",
+     "d": "2026-12-05",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55689296871",
-     "t": "IMG_1177",
-     "u": "https://live.staticflickr.com/65535/55689296871_a602d8c244_b.jpg",
-     "d": "2026-12-04",
+     "k": "tag:flickr.com,2005:/photo/55689633527",
+     "t": "Lake Norman Car Guys Meetup October 2025",
+     "u": "https://live.staticflickr.com/65535/55689633527_6bfe35194c_b.jpg",
+     "d": "2026-12-05",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55689407328",
-     "t": "N-2026-12-04-1930_f",
-     "u": "https://live.staticflickr.com/65535/55689407328_42af789bc5_b.jpg",
-     "d": "2026-12-04",
+     "k": "tag:flickr.com,2005:/photo/55690632291",
+     "t": "Screenshot_20261204-141201",
+     "u": "https://live.staticflickr.com/65535/55690632291_c6e5b9a411_b.jpg",
+     "d": "2026-12-05",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55689408383",
-     "t": "1225 GW690 Ektar 100 47b (1 of 1)",
-     "u": "https://live.staticflickr.com/65535/55689408383_fa42fa4f96_b.jpg",
-     "d": "2026-12-04",
+     "k": "tag:flickr.com,2005:/photo/55690632466",
+     "t": "20261204200012_001",
+     "u": "https://live.staticflickr.com/65535/55690632466_241cc0f094_b.jpg",
+     "d": "2026-12-05",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55689409703",
-     "t": "",
-     "u": "https://live.staticflickr.com/65535/55689409703_7852f02660_b.jpg",
-     "d": "2026-12-04",
+     "k": "tag:flickr.com,2005:/photo/55690632936",
+     "t": "Cierre de año judo",
+     "u": "https://live.staticflickr.com/65535/55690632936_e4673d6a25_b.jpg",
+     "d": "2026-12-05",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55689409718",
-     "t": "",
-     "u": "https://live.staticflickr.com/65535/55689409718_ba2629ec6b_b.jpg",
-     "d": "2026-12-04",
+     "k": "tag:flickr.com,2005:/photo/55690745438",
+     "t": "Oak Park rainy morning",
+     "u": "https://live.staticflickr.com/65535/55690745438_0ff42ac93b_b.jpg",
+     "d": "2026-12-05",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55689466799",
-     "t": "",
-     "u": "https://live.staticflickr.com/65535/55689466799_f121d4d8e2_b.jpg",
-     "d": "2026-12-04",
+     "k": "tag:flickr.com,2005:/photo/55690745503",
+     "t": "20261204_173610",
+     "u": "https://live.staticflickr.com/65535/55690745503_1487c81a5a_b.jpg",
+     "d": "2026-12-05",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55689467299",
-     "t": "IMG_20261204_075050",
-     "u": "https://live.staticflickr.com/65535/55689467299_12b63c164f_b.jpg",
-     "d": "2026-12-04",
+     "k": "tag:flickr.com,2005:/photo/55690745813",
+     "t": "DSC07562.jpg",
+     "u": "https://live.staticflickr.com/65535/55690745813_db273e2abb_b.jpg",
+     "d": "2026-12-05",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55689467334",
-     "t": "Cambridge berries",
-     "u": "https://live.staticflickr.com/65535/55689467334_2e1f9ddff8_b.jpg",
-     "d": "2026-12-04",
+     "k": "tag:flickr.com,2005:/photo/55690747183",
+     "t": "West Kowloon, Hong Kong",
+     "u": "https://live.staticflickr.com/65535/55690747183_f1e8c79ff2_b.jpg",
+     "d": "2026-12-05",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55689467564",
-     "t": "Temp",
-     "u": "https://live.staticflickr.com/video/55689467564/ff5c3d1ec6/360p.mp4?s=eyJpIjo1NTY4OTQ2NzU2NCwiZSI6MTc5NjM4MjE1NywicyI6IjFkNGNhYTk5ZjMxYThhMjhkOWRlMTE4MjljZmMzNDE2NmZhYzk0OGEiLCJ2IjoxfQ",
-     "d": "2026-12-04",
+     "k": "tag:flickr.com,2005:/photo/55690809279",
+     "t": "Hydra_sWmVE4cSYd",
+     "u": "https://live.staticflickr.com/65535/55690809279_6278cd29ec_b.jpg",
+     "d": "2026-12-05",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55689467679",
-     "t": "",
-     "u": "https://live.staticflickr.com/65535/55689467679_fc8e570e8a_b.jpg",
-     "d": "2026-12-04",
+     "k": "tag:flickr.com,2005:/photo/55690809774",
+     "t": "DSC05749",
+     "u": "https://live.staticflickr.com/65535/55690809774_f895cc544b_b.jpg",
+     "d": "2026-12-05",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55689468084",
-     "t": "chrome_ZRVOvRKksf",
-     "u": "https://live.staticflickr.com/65535/55689468084_43f4660418_b.jpg",
-     "d": "2026-12-04",
+     "k": "tag:flickr.com,2005:/photo/55690810164",
+     "t": "Natal de Luz na Regional Vargem das Flores - 04/12/2026",
+     "u": "https://live.staticflickr.com/65535/55690810164_3e4dbb508b_b.jpg",
+     "d": "2026-12-05",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55689696945",
-     "t": "N-2026-12-04-1930_f",
-     "u": "https://live.staticflickr.com/65535/55689696945_22ee9235e0_b.jpg",
-     "d": "2026-12-04",
+     "k": "tag:flickr.com,2005:/photo/55691035835",
+     "t": "D-2026-12-05-1145_f",
+     "u": "https://live.staticflickr.com/65535/55691035835_bef24a6986_b.jpg",
+     "d": "2026-12-05",
+     "s": ""
+    },
+    {
+     "k": "tag:flickr.com,2005:/photo/55691036300",
+     "t": "IMG_20261205_122547",
+     "u": "https://live.staticflickr.com/65535/55691036300_6f77fb675e_b.jpg",
+     "d": "2026-12-05",
+     "s": ""
+    },
+    {
+     "k": "tag:flickr.com,2005:/photo/55691036520",
+     "t": "Shop & Hop 2026 - Christmas",
+     "u": "https://live.staticflickr.com/65535/55691036520_d0db18e3f9_b.jpg",
+     "d": "2026-12-05",
      "s": ""
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "chipscheese": {
    "items": [
@@ -13225,7 +13232,7 @@
      "s": "Hello you fine Internet folks,"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "techinsights_web": {
    "items": [
@@ -13235,6 +13242,13 @@
      "u": "https://www.techinsights.com/webinar/2027-outlook-sustainability",
      "d": "2026-12-09",
      "s": "Sustainability Outlook for 2027 | TechInsights Webinar JWinters Wed, 12/09/2026 - 11:00"
+    },
+    {
+     "k": "61997 at https://www.techinsights.com",
+     "t": "podcast images",
+     "u": "https://www.techinsights.com/blog/podcast-images",
+     "d": "2026-12-04",
+     "s": "podcast images JWinters Fri, 12/04/2026 - 14:52"
     },
     {
      "k": "61950 at https://www.techinsights.com",
@@ -13263,16 +13277,9 @@
      "u": "https://www.techinsights.com/behind-the-headlines/2026-11-25",
      "d": "2026-11-25",
      "s": "NVIDIA's Real Risk, AI Capex on Credit and More | Behind the Headlines JWinters Wed, 11/25/2026 - 16:45"
-    },
-    {
-     "k": "61990 at https://www.techinsights.com",
-     "t": "Jensen Huang Back at NVIDIA, HBM Sold Out | Chip Observer",
-     "u": "https://www.techinsights.com/chip-observer/november-2026",
-     "d": "2026-11-23",
-     "s": "Jensen Huang Back at NVIDIA, HBM Sold Out | Chip Observer JWinters Mon, 11/23/2026 - 18:49"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "caresoft": {
    "items": [
@@ -13309,10 +13316,17 @@
   },
   "carnewschina": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "simplexity": {
    "items": [
+    {
+     "k": "https://www.simplexitypd.com/?p=5249",
+     "t": "HACKADAY SUPERCON 2026: WHAT’S NEW IN COMMANDING HARDWARE AND SOFTWARE",
+     "u": "https://www.simplexitypd.com/blog/hackaday-supercon-2026-whats-new-in-commanding-hardware-and-software/",
+     "d": "2026-12-04",
+     "s": "This year I spent a weekend at Hackaday Supercon, surrounded by fellow tinkerers, makers, and programmers. I came home with a 3D-printed…"
+    },
     {
      "k": "https://www.simplexitypd.com/?p=5229",
      "t": "THE PEOPLE BEHIND THE PRODUCTS: HOW CULTURE SHAPES ENGINEERING AT SIMPLEXITY",
@@ -13356,15 +13370,15 @@
      "s": "There are many companies exploring AI in mechanical design in 2026. Before we jump into generative design, let’s first acknowledge that AI…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "ccc": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "ifixit_med": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "nomagicpill": {
    "items": [
@@ -13474,10 +13488,24 @@
      "s": "In-depth look at semiconductor fab safety protocols and systems"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "semiwiki": {
    "items": [
+    {
+     "k": "https://semiwiki.com/?p=377120",
+     "t": "The Transformation of Advanced Packaging: Are Intel, TSMC and Samsung Converging or Diverging?",
+     "u": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377120-the-transformation-of-advanced-packaging-are-intel-tsmc-and-samsung-converging-or-diverging/",
+     "d": "2026-12-04",
+     "s": "For decades, semiconductor innovation was primarily associated with transistor scaling. Today, the increasing computational, memory and…"
+    },
+    {
+     "k": "https://semiwiki.com/?p=376981",
+     "t": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
+     "u": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376981-microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments-with-tsmc/",
+     "d": "2026-12-04",
+     "s": "Microsoft is preparing to expand its custom-designed Azure Maia artificial intelligence (AI) accelerator platform to multi-gigawatt…"
+    },
     {
      "k": "https://semiwiki.com/?p=376922",
      "t": "CTO Interview with Anirudh Kothur of Tuple Technologies",
@@ -13498,23 +13526,9 @@
      "u": "https://semiwiki.com/ip/quadric/376927-kyocera-speeds-soc-design-time-by-porting-entire-ai-signal-chains-to-quadrics-chimera-gpnpu/",
      "d": "2026-12-03",
      "s": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing…"
-    },
-    {
-     "k": "https://semiwiki.com/?p=376860",
-     "t": "CTO Interview with Ilan Sever of Weebit Nano",
-     "u": "https://semiwiki.com/ip/weebit-nano/376860-cto-interview-with-ilan-sever-of-weebit-nano/",
-     "d": "2026-12-02",
-     "s": "As Chief Memory Architect, Ilan has over 30 years of design & project-management expertise in the field of Non-Volatile-Memory,…"
-    },
-    {
-     "k": "https://semiwiki.com/?p=376734",
-     "t": "Z2RAM Targets Near-SRAM Speeds at Five Times the Density",
-     "u": "https://semiwiki.com/semiconductor-manufacturers/376734-z2ram-targets-near-sram-speeds-at-five-times-the-density/",
-     "d": "2026-12-02",
-     "s": "Startup Nagare Labs sees a role for its vertically stacked memory in data center accelerators and robots that process sensor data in real…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "ksn_web": {
    "items": [
@@ -13568,10 +13582,24 @@
      "s": "Patreon Thanks to our new Patreon supporters! Kyle Paxton Irving Patrick Chase Robert Angerer Willow Cheney Chris Cramer Paul Nawashar…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "heddels": {
    "items": [
+    {
+     "k": "https://www.heddels.com/?p=251630",
+     "t": "Sethu Sees Your Five-Pocket Jeans & Raises the Stakes with Eight Pockets & Yarn-Dyed Khadi",
+     "u": "https://www.heddels.com/2026/12/sethu-sees-your-five-pocket-jeans-raises-the-stakes-with-eight-pockets-yarn-dyed-khadi/",
+     "d": "2026-12-04",
+     "s": "If Gillette can jump from two blades to five, I see no reason why Sethu can’t design an 8-Pocket Jean.... The post Sethu Sees Your…"
+    },
+    {
+     "k": "https://www.heddels.com/?p=251760",
+     "t": "The North Face Renders Its Legendary Base Camp Duffle Bag in Leather",
+     "u": "https://www.heddels.com/2026/12/the-north-face-renders-its-legendary-base-camp-duffle-bag-in-leather/",
+     "d": "2026-12-04",
+     "s": "It’s typically not a good thing if your bag is getting stares while you’re making your way through airport security.... The post The North…"
+    },
     {
      "k": "https://www.heddels.com/?p=249941",
      "t": "Fade Friday – Iron Heart IH-777-SLB (1 Year, 11 Washes)",
@@ -13627,23 +13655,9 @@
      "u": "https://www.heddels.com/2026/11/brave-star-selvage-offers-89-mystery-selvedge-for-black-friday/",
      "d": "2026-11-27",
      "s": "Costs may be rising across the board—the average price of a flat white is $5—but Brave Star Selvage keeps American-made... The post Brave…"
-    },
-    {
-     "k": "https://www.heddels.com/?p=250928",
-     "t": "Unbleached Apparel Drops “Flatlock” Edition of its Foxfibre T-Shirts",
-     "u": "https://www.heddels.com/2026/11/unbleached-apparel-drops-flatlock-edition-of-its-foxfibre-t-shirts/",
-     "d": "2026-11-20",
-     "s": "As a native New Mexican and self-described desert rat, I’ve always appreciated the special beauty of the desert. This new... The post…"
-    },
-    {
-     "k": "https://www.heddels.com/?p=249918",
-     "t": "Fade Friday – Samurai x Oldblue Co. S510XX 21 oz. (4 Years, 5 Washes)",
-     "u": "https://www.heddels.com/2026/11/fade-friday-samurai-x-oldblue-co-s510xx-21-oz-4-years-5-washes/",
-     "d": "2026-11-20",
-     "s": "Osaka-based Samurai Jeans and South Jakarta’s Oldblue Co. joined forces to create the “Eastern Alliance” denim back in 2022. Born... The…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "fashionrev": {
    "items": [
@@ -13662,7 +13676,7 @@
      "s": "In Conversation with: Dr. Julia English. Beyond functionality: How repair forces us to slow down and cherish our clothing. By: Fashion…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "apriori": {
    "items": [
@@ -13798,7 +13812,7 @@
      "s": "Ask a European regulator how to handle a new technology, and the instinct is predictable: find someone to blame, then write a rule so it…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "galorath": {
    "items": [
@@ -13817,7 +13831,7 @@
      "s": "A single compromised AI agent can spread across a network of up to a million others. That finding, reported by Defense One, arrives in the…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "icknowledge": {
    "items": [
@@ -13827,6 +13841,13 @@
      "u": "https://techinsights.com/webinar/2027-outlook-sustainability",
      "d": "2026-12-09",
      "s": "Sustainability Outlook for 2027 | TechInsights Webinar JWinters Wed, 12/09/2026 - 11:00"
+    },
+    {
+     "k": "61997 at https://techinsights.com",
+     "t": "podcast images",
+     "u": "https://techinsights.com/blog/podcast-images",
+     "d": "2026-12-04",
+     "s": "podcast images JWinters Fri, 12/04/2026 - 14:52"
     },
     {
      "k": "61950 at https://techinsights.com",
@@ -13855,20 +13876,13 @@
      "u": "https://techinsights.com/behind-the-headlines/2026-11-25",
      "d": "2026-11-25",
      "s": "NVIDIA's Real Risk, AI Capex on Credit and More | Behind the Headlines JWinters Wed, 11/25/2026 - 16:45"
-    },
-    {
-     "k": "61990 at https://techinsights.com",
-     "t": "Jensen Huang Back at NVIDIA, HBM Sold Out | Chip Observer",
-     "u": "https://techinsights.com/chip-observer/november-2026",
-     "d": "2026-11-23",
-     "s": "Jensen Huang Back at NVIDIA, HBM Sold Out | Chip Observer JWinters Mon, 11/23/2026 - 18:49"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "semianalysis": {
    "items": [],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "bnef": {
    "items": [
@@ -13943,7 +13957,7 @@
      "s": "REPORT Published on September 14, 2026 Executive summary Natural gas is set to play a critical role in meeting data center power demand. It…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "iceaa": {
    "items": [
@@ -14018,10 +14032,17 @@
      "s": "Cost Estimating NewsBrief: September 18, 2026 DoD moves to replace government-unique accounting standards with GAAP (Federal News Network)…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "humanoidguide": {
    "items": [
+    {
+     "k": "https://humanoid.guide/agilitys-digit-joins-air-force-aircraft-inspection-project/",
+     "t": "Agility’s Digit joins Air Force aircraft inspection project",
+     "u": "https://humanoid.guide/agilitys-digit-joins-air-force-aircraft-inspection-project/",
+     "d": "2026-12-04",
+     "s": "An 18 month Air Force contract will put Digit into aircraft inspection development, with Asylon targeting one operator supervising five or…"
+    },
     {
      "k": "https://humanoid.guide/optimus-video-highlights-toe-articulation-in-walking-motion/",
      "t": "Optimus video highlights toe articulation in walking motion",
@@ -14084,19 +14105,26 @@
      "u": "https://humanoid.guide/welcome-lever/",
      "d": "2026-11-30",
      "s": "LEVER is a bipedal industrial humanoid from Youibot Robotics Co., Ltd., designed for semiconductor manufacturing and energy facilities.…"
-    },
-    {
-     "k": "https://humanoid.guide/welcome-iron-v2/",
-     "t": "Welcome, IRON V2!",
-     "u": "https://humanoid.guide/welcome-iron-v2/",
-     "d": "2026-11-30",
-     "s": "IRON V2 is a humanoid robot from XPENG, the Chinese electric vehicle manufacturer based in Guangzhou. Standing 170 cm tall and weighing 62…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "therobotreport": {
    "items": [
+    {
+     "k": "https://www.therobotreport.com/?p=590418",
+     "t": "Put the right intelligence in the right place",
+     "u": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+     "d": "2026-12-04",
+     "s": "This week's guest, Nagesh Puppala, is GM of Physical AI & Robotics at Intel Corporation, where he leads strategy and execution. The post…"
+    },
+    {
+     "k": "https://www.therobotreport.com/?p=590383",
+     "t": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+     "u": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+     "d": "2026-12-04",
+     "s": "UR customers can use Inbolt's technology for tasks ranging from screwdriving and machine tending to rack loading and depalletizing. The…"
+    },
     {
      "k": "https://www.therobotreport.com/?p=590414",
      "t": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
@@ -14187,26 +14215,19 @@
      "u": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
      "d": "2026-11-27",
      "s": "GXO didn't disclose which providers it would increase deployments with, but let's take a look at the existing technologies in its…"
-    },
-    {
-     "k": "https://www.therobotreport.com/?p=590372",
-     "t": "How Vention is cutting factory programming from weeks to minutes",
-     "u": "https://www.therobotreport.com/how-vention-is-cutting-factory-programming-from-weeks-to-minutes/",
-     "d": "2026-11-25",
-     "s": "Etienne Lacroix explains why AI deployment—not just better models—will define the future of industrial automation. The post How Vention is…"
-    },
-    {
-     "k": "https://www.therobotreport.com/?p=590368",
-     "t": "FCC should focus on robot security, not country of origin",
-     "u": "https://www.therobotreport.com/fcc-should-focus-on-robot-security-not-country-of-origin/",
-     "d": "2026-11-25",
-     "s": "Where a robot was assembled tells you little about who controls it once it's deployed, writes Brain Corp CEO David Pinn. The post FCC…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "ieeespectrum": {
    "items": [
+    {
+     "k": "https://spectrum.ieee.org/anthropic-ipo-security",
+     "t": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
+     "u": "https://spectrum.ieee.org/anthropic-ipo-security",
+     "d": "2026-12-04",
+     "s": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest…"
+    },
     {
      "k": "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership",
      "t": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
@@ -14304,16 +14325,9 @@
      "u": "https://spectrum.ieee.org/personal-branding-for-engineers",
      "d": "2026-11-18",
      "s": "This article is crossposted from IEEE Spectrum ’s careers newsletter. Sign up now to get insider tips, expert advice, and practical…"
-    },
-    {
-     "k": "https://spectrum.ieee.org/ieee-ethics-ai-systems",
-     "t": "IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems",
-     "u": "https://spectrum.ieee.org/ieee-ethics-ai-systems",
-     "d": "2026-11-17",
-     "s": "Policymakers, technologists, and members of the public have raised concerns about the harm AI’s rapid advancement might cause to society.…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "hellot": {
    "items": [
@@ -14423,7 +14437,7 @@
      "s": "오늘의 시장 한눈에 KOSPI는 6거래일 연속 상승하며 5,518.27p(+3.17%, ▲169.41p)로 마감했다. 글로벌 메모리 반도체 공급 부족 장기화 전망과 미국 에너지 인프라 규제 완화(BAAJA 법) 영향으로 전기·전자 및 기계·장비주…"
     }
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-05"
   },
   "hackteria": {
    "items": [],
