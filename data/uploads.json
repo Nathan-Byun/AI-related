@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28",
+ "updatedAt": "2026-12-29",
  "note": "요약은 각 채널·사이트가 쓴 설명 앞부분이라 원문 언어 그대로 나옵니다.",
  "channels": {
   "agentjayz": {
@@ -220,7 +220,7 @@
      "s": "Links: - Patreon (Support the channel directly!): - X: - Newsletter & Podcast (available through Stratechery Plus): - LinkedIn (feel free…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "bigclive": {
    "items": [
@@ -1370,59 +1370,73 @@
   "hackaday_web": {
    "items": [
     {
-     "k": "https://hackaday.com/?p=1460876",
-     "t": "Watching the Geminids By Radio",
-     "u": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/",
+     "k": "https://hackaday.com/?p=1458383",
+     "t": "Measuring 20-Nanometer Displacements with an Opto-Interrupter",
+     "u": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
+     "d": "2026-12-29",
+     "s": "The hardest part of making a highly precise displacement sensor isn’t getting the raw precision – a sensitive ADC makes that easy – but…"
+    },
+    {
+     "k": "https://hackaday.com/?p=1461039",
+     "t": "40c3: Liberating Distance Measurement on the ESP32-C3",
+     "u": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
+     "d": "2026-12-29",
+     "s": "The 40th Chaos Communication Congress (40c3) is on, and interesting talks are starting to roll in. On day one, [Daniel von Kirschten] and…"
+    },
+    {
+     "k": "https://hackaday.com/?p=1460383",
+     "t": "Firing a Marx Generator with a Laser-Triggered Spark Gap",
+     "u": "https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/",
      "d": "2026-12-28",
-     "s": "Radio waves reflect off of a lot of things. Sometimes that’s to our detriment, like trying to get good WiFi coverage in a big house or…"
+     "s": "To control the discharge of the extremely high voltages it uses to induce fusion reactions, Sandia National Laboratory’s Z machine uses…"
     },
     {
-     "k": "https://hackaday.com/?p=1459923",
-     "t": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
-     "u": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/",
-     "d": "2026-12-27",
-     "s": "It’s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) — these precise near real-time measurements…"
+     "k": "https://hackaday.com/?p=1460868",
+     "t": "Open-Source Laser Powder Bed Fusion Machine",
+     "u": "https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/",
+     "d": "2026-12-28",
+     "s": "Although research teams in various labs had been building proprietary 3D printers for commercial applications since the ’80s, it wasn’t…"
     },
     {
-     "k": "https://hackaday.com/?p=1435863",
-     "t": "How Computers Align 3D Scans With Iterative Closest Point",
-     "u": "https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/",
-     "d": "2026-12-27",
-     "s": "When you have multiple scans that you wish to stitch together into a single 2D or 3D scan you have to somehow align these scans with each…"
+     "k": "https://hackaday.com/?p=1460862",
+     "t": "Building a Shape-Shifting VTOL Quadcopter",
+     "u": "https://hackaday.com/2026/12/28/building-a-shape-shifting-vtol-quadcopter/",
+     "d": "2026-12-28",
+     "s": "Combining the advantages of quadcopters and RC airplanes into a single machine would create a system capable of vertical take-off and…"
     },
     {
-     "k": "https://hackaday.com/?p=1460131",
-     "t": "Building a Rover to Explore a Collapsed Tunnel",
-     "u": "https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/",
-     "d": "2026-12-27",
-     "s": "Frank Borman, Commander of the Apollo 8 Mission, is quoted as saying, “Exploration is really the essence of the human spirit“. There are…"
+     "k": "https://hackaday.com/?p=1460113",
+     "t": "The Noise-Reduction Systems that Addressed Audio Tape’s Flaws",
+     "u": "https://hackaday.com/2026/12/28/the-noise-reduction-systems-that-addressed-audio-tapes-flaws/",
+     "d": "2026-12-28",
+     "s": "Analog audio tapes work by magnetizing iron granules to reproduce a recorded voltage waveform. Subsequently, a read head can pick up this…"
     },
     {
-     "k": "https://hackaday.com/?p=1460240",
-     "t": "Overbuilding a Tape Dispenser with Hand Tools",
-     "u": "https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/",
-     "d": "2026-12-27",
-     "s": "Of all the many kinds of tape in a hacker’s tool bag, duck tape remains the most versatile. We all have a repair or two bodged together…"
-    },
-    {
-     "k": "https://hackaday.com/?p=1460716",
-     "t": "Emulating the Fairchild F8 processor with an AVR",
-     "u": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/",
-     "d": "2026-12-27",
-     "s": "After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme] was dismayed to discover that the memory backup battery…"
-    },
-    {
-     "k": "https://hackaday.com/?p=1460485",
-     "t": "Portable 64 is Getting Real Hardware",
-     "u": "https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/",
-     "d": "2026-12-27",
-     "s": "About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the…"
+     "k": "https://hackaday.com/?p=1460609",
+     "t": "The Cube Collective Is Listening",
+     "u": "https://hackaday.com/2026/12/28/the-cube-collective-is-listening/",
+     "d": "2026-12-28",
+     "s": "A cube with a complex, glowing surface, sits in the corner of the room. Listening, thinking, patiently analysing. It powers up its mmWave…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "chargerlab_web": {
    "items": [
+    {
+     "k": "https://www.chargerlab.com/teardown-of-huawei-3000w-sic-server-power-supply-pac3000s12-bh/",
+     "t": "Teardown of HUAWEI 3000W SiC Server Power Supply (PAC3000S12-BH)",
+     "u": "https://www.chargerlab.com/teardown-of-huawei-3000w-sic-server-power-supply-pac3000s12-bh/",
+     "d": "2026-12-28",
+     "s": "The HUAWEI 3000W server power supply, model PAC3000S12-BH, supports 100–130V and 200–240V AC input, as well as 240V DC input."
+    },
+    {
+     "k": "https://www.chargerlab.com/analysis-of-lozen-lzc3106g-e-bike-charger-design-with-64v10a-output/",
+     "t": "Analysis of Lozen LZC3106G E-Bike Charger Design with 64V/10A Output",
+     "u": "https://www.chargerlab.com/analysis-of-lozen-lzc3106g-e-bike-charger-design-with-64v10a-output/",
+     "d": "2026-12-28",
+     "s": "The Lozen LZC3106G E-Bike Charger uses a two-stage PFC+LLC architecture and delivers 64V/10A."
+    },
     {
      "k": "https://www.chargerlab.com/teardown-of-baseus-picogo-air-am72-magnetic-power-bank-qi2-5000mah-25w/",
      "t": "Teardown of Baseus PicoGo Air AM72 Magnetic Power Bank Qi2 5000mAh 25W",
@@ -1478,23 +1492,9 @@
      "u": "https://www.chargerlab.com/analysis-of-convert-csv3872-based-24w-auxiliary-power-supply-reference-design-for-800v-ai-server-architectures/",
      "d": "2026-12-23",
      "s": "The CSV3872 combines a 1700V SiC power device, high-voltage startup circuitry, and current sensing in a single IC."
-    },
-    {
-     "k": "https://www.chargerlab.com/how-to-test-fast-charging-protocols-and-read-pdos-with-the-chargerlab-power-z-km003c-tester/",
-     "t": "How to Test Fast Charging Protocols and Read PDOs with the ChargerLAB POWER-Z KM003C Tester",
-     "u": "https://www.chargerlab.com/how-to-test-fast-charging-protocols-and-read-pdos-with-the-chargerlab-power-z-km003c-tester/",
-     "d": "2026-12-22",
-     "s": "1. Test Equipment USB power meter: POWER-Z KM003C (supports bidirectional readings) Power source: 240W charger Cables: 240W USB-C to USB-C…"
-    },
-    {
-     "k": "https://www.chargerlab.com/analysis-of-the-nxp-and-innoscience-gan-solution-delivering-a-steady-240w/",
-     "t": "Analysis of the NXP and Innoscience GaN Solution Delivering a Steady 240W",
-     "u": "https://www.chargerlab.com/analysis-of-the-nxp-and-innoscience-gan-solution-delivering-a-steady-240w/",
-     "d": "2026-12-22",
-     "s": "This 240W USB PD 3.1 power supply design combines active bridge rectification, PFC boost conversion, an AHB topology, and secondary-side…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "shirriff": {
    "items": [
@@ -1560,19 +1560,61 @@
      "u": "http://www.righto.com/2026/07/ibm-604-trigger-tube-module.html",
      "d": "2026-07-31",
      "s": ""
-    },
-    {
-     "k": "tag:blogger.com,1999:blog-6264947694886887540.post-6128667078814016380",
-     "t": "Examining circuit boards from the Space Shuttle's I/O Processor",
-     "u": "http://www.righto.com/2026/06/space-shuttle-io-processor-boards.html",
-     "d": "2026-06-28",
-     "s": ""
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "semieng": {
    "items": [
+    {
+     "k": "https://semiengineering.com/?p=24286106",
+     "t": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+     "u": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+     "d": "2026-12-28",
+     "s": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for…"
+    },
+    {
+     "k": "https://semiengineering.com/?p=24286104",
+     "t": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+     "u": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+     "d": "2026-12-28",
+     "s": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of…"
+    },
+    {
+     "k": "https://semiengineering.com/?p=24286102",
+     "t": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
+     "u": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
+     "d": "2026-12-28",
+     "s": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam…"
+    },
+    {
+     "k": "https://semiengineering.com/?p=24286100",
+     "t": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
+     "u": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/",
+     "d": "2026-12-28",
+     "s": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers…"
+    },
+    {
+     "k": "https://semiengineering.com/?p=24286098",
+     "t": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
+     "u": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/",
+     "d": "2026-12-28",
+     "s": "A new technical paper titled “Duet: Harmonizing Compute and Memory Demands for LLM Decoding” was published by researchers at Duke…"
+    },
+    {
+     "k": "https://semiengineering.com/?p=24286096",
+     "t": "Improving Coverage Closure In Functional Verification Using Reinforcement Learning (USC)",
+     "u": "https://semiengineering.com/improving-coverage-closure-in-functional-verification-using-reinforcement-learning-usc/",
+     "d": "2026-12-28",
+     "s": "A new technical paper titled “StimForge: Branched Simulator-in-the-Loop Reinforcement Learning for Coverage Closure” was published by…"
+    },
+    {
+     "k": "https://semiengineering.com/?p=24286094",
+     "t": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+     "u": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
+     "d": "2026-12-28",
+     "s": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by…"
+    },
     {
      "k": "https://semiengineering.com/?p=24286070",
      "t": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
@@ -1593,58 +1635,9 @@
      "u": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
      "d": "2026-12-23",
      "s": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause…"
-    },
-    {
-     "k": "https://semiengineering.com/?p=24286066",
-     "t": "Blog Review: Dec. 23",
-     "u": "https://semiengineering.com/blog-review-dec-23-2/",
-     "d": "2026-12-23",
-     "s": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog…"
-    },
-    {
-     "k": "https://semiengineering.com/?p=24286040",
-     "t": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-     "u": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-     "d": "2026-12-22",
-     "s": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first…"
-    },
-    {
-     "k": "https://semiengineering.com/?p=24285955",
-     "t": "2026 In Review: Faster Design, Harder To Trust",
-     "u": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-     "d": "2026-12-22",
-     "s": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on…"
-    },
-    {
-     "k": "https://semiengineering.com/?p=24285989",
-     "t": "A Link Is Not Architecture",
-     "u": "https://semiengineering.com/a-link-is-not-architecture/",
-     "d": "2026-12-22",
-     "s": "Why multi-die systems need more than die-to-die connectivity. The post A Link Is Not Architecture appeared first on Semiconductor…"
-    },
-    {
-     "k": "https://semiengineering.com/?p=24285832",
-     "t": "Can AI Capture Chip Design Expertise?",
-     "u": "https://semiengineering.com/can-ai-capture-chip-design-expertise/",
-     "d": "2026-12-22",
-     "s": "AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts? The post Can…"
-    },
-    {
-     "k": "https://semiengineering.com/?p=24285970",
-     "t": "AI Interconnect: Scale-Up Vs. Scale-Out Explained",
-     "u": "https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained/",
-     "d": "2026-12-22",
-     "s": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The post AI…"
-    },
-    {
-     "k": "https://semiengineering.com/?p=24285980",
-     "t": "Designing Quieter Ships With Acoustic Simulation Software",
-     "u": "https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software/",
-     "d": "2026-12-22",
-     "s": "No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "eevblog": {
    "items": [
@@ -2646,7 +2639,7 @@
      "s": "I think i improved it... would you take off the matte screen protector on your New iPhone Duo? You can get up to 40% off your @ridge…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "pbk": {
    "items": [
@@ -4725,7 +4718,7 @@
      "s": "Rivian R2 Review – Perfect for Daily Driving & Everyday Adventures Subscribe to Engineering Explained for more videos! - Recommended Books…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "rich": {
    "items": [
@@ -5887,6 +5880,13 @@
   "everyday": {
    "items": [
     {
+     "k": "KwimFj8MIvo",
+     "t": "Super Heavy Booster 23 caught by Tower 2 at Starbase TX, on December 21, 2026.",
+     "u": "https://www.youtube.com/shorts/KwimFj8MIvo",
+     "d": "2026-12-28",
+     "s": "Video from SpaceX"
+    },
+    {
      "k": "DpK7YjT7sKg",
      "t": "Incredible footage of Starship S43 being caught by the “Mechazilla” chopsticks!",
      "u": "https://www.youtube.com/shorts/DpK7YjT7sKg",
@@ -5983,16 +5983,9 @@
      "u": "https://www.youtube.com/watch?v=AQFrpZaOpcQ",
      "d": "2026-11-14",
      "s": "Time subject to change!!! Assuming successful launch on Friday, November 13th, SpaceX is targeting the first-ever catch of a Starship upper…"
-    },
-    {
-     "k": "QJFdKoKNn2M",
-     "t": "[4K] Watch Starship's First DOUBLE CATCH!!!",
-     "u": "https://www.youtube.com/watch?v=QJFdKoKNn2M",
-     "d": "2026-11-14",
-     "s": "SpaceX is targeting Starship Flight 15 NET Friday, November 13, 2026 at 4:45 p.m. CT (22:45 UTC), with a 75-minute window. This will be the…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "manley": {
    "items": [
@@ -6102,7 +6095,7 @@
      "s": "The SLAC National Accelerator Laboratory is a particle accelerator which works with electrons and in the past it was instrumental in the…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "nsf": {
    "items": [
@@ -6458,7 +6451,7 @@
      "s": "LIFETIME OF RANKINGS: SUNEX: AP THOR: The Milwaukee 3771 M18 Striker is here! It's the world's first true cordless air hammer in .401 shank…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "engmind": {
    "items": [
@@ -6517,7 +6510,7 @@
      "s": "When I started at sea, staying in touch with home meant waiting for letters to arrive and standing in long queues for expensive, short…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "abom": {
    "items": [
@@ -6824,7 +6817,7 @@
      "s": "This work was supported by the Alfred P. Sloan Foundation, enhancing public understanding of science and technology in the modern era, in…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "jayfix": {
    "items": [
@@ -7526,10 +7519,17 @@
      "s": "Hey Folks! Some Straight-Line Engine guilloche fun, share this one with someone you think might enjoy it and do please enjoy! Cheers,…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "wristwatch": {
    "items": [
+    {
+     "k": "4ygMO0iYSAM",
+     "t": "Setting the Train of Wheels",
+     "u": "https://www.youtube.com/shorts/4ygMO0iYSAM",
+     "d": "2026-12-28",
+     "s": "Setting the train of wheels into place on this Waltham for the blind. #watches #watchmaking #watchrepair"
+    },
     {
      "k": "65qZwNQTmiA",
      "t": "From Scotch Tape to Slick Timepiece",
@@ -7627,16 +7627,9 @@
      "u": "https://www.youtube.com/shorts/rcNlDTAsqT8",
      "d": "2026-12-09",
      "s": "I revived a $28 \"MADE IN USSR\" eBay find with our Wristwatch Revival Complete Kit. #watches #watchmaking #watchrepair"
-    },
-    {
-     "k": "hyXuM9itjIQ",
-     "t": "Type A11 Elgin WWII Military Watch",
-     "u": "https://www.youtube.com/shorts/hyXuM9itjIQ",
-     "d": "2026-12-08",
-     "s": "This rusted Elgin military watch is in better shape than expected, even if the crown broke off. #watches #watchmaking #watchrepair"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "rgme": {
    "items": [],
@@ -7755,7 +7748,7 @@
      "s": "Exploring what is (possibly) the largest retro-focused game convention in the country! MGC in Milwaukee, Wisconsin is full of pinball and…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "8bitguy": {
    "items": [
@@ -10072,6 +10065,34 @@
   "insiderbiz": {
    "items": [
     {
+     "k": "I5dzJzJ-jpU",
+     "t": "#US airstrikes hit a #military facility in #Havana. Here's what officials say about the attack.",
+     "u": "https://www.youtube.com/shorts/I5dzJzJ-jpU",
+     "d": "2026-12-28",
+     "s": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and…"
+    },
+    {
+     "k": "eJTmMTMSsEE",
+     "t": "Here are twelve stories Business Insider covered in 2026. Which caught your eye? #bestof2026",
+     "u": "https://www.youtube.com/shorts/eJTmMTMSsEE",
+     "d": "2026-12-28",
+     "s": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and…"
+    },
+    {
+     "k": "UB0pFT0uaV0",
+     "t": "How did this NYC #entrepreneur pay off her #studentloans while building a #business? #finances",
+     "u": "https://www.youtube.com/shorts/UB0pFT0uaV0",
+     "d": "2026-12-28",
+     "s": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and…"
+    },
+    {
+     "k": "tJXxh_lzGvs",
+     "t": "Breaking Down My $39,000 Salary In Tokyo, Japan | The Pay Check",
+     "u": "https://www.youtube.com/watch?v=tJXxh_lzGvs",
+     "d": "2026-12-28",
+     "s": "Ebi Fried is a social media marketer living in Tokyo, Japan, earning about $39,000 a year. Originally from Australia, she works full-time…"
+    },
+    {
      "k": "xrdwAw8lbME",
      "t": "What happened to America's #bell industry? #manufacturing #smallbusiness",
      "u": "https://www.youtube.com/shorts/xrdwAw8lbME",
@@ -10147,37 +10168,9 @@
      "u": "https://www.youtube.com/shorts/7YHKsmOJ9E4",
      "d": "2026-12-21",
      "s": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and…"
-    },
-    {
-     "k": "ykoTdoFVT9Q",
-     "t": "#WarrenBuffett on how to be known as someone who delivers results at work. #careeradvice",
-     "u": "https://www.youtube.com/shorts/ykoTdoFVT9Q",
-     "d": "2026-12-21",
-     "s": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and…"
-    },
-    {
-     "k": "awQu_9WtfdQ",
-     "t": "What The Military Taught Navy Federal's CEO About Building Trust",
-     "u": "https://www.youtube.com/shorts/awQu_9WtfdQ",
-     "d": "2026-12-21",
-     "s": "Sponsored by Navy Federal Credit Union Before becoming president and CEO of Navy Federal, Dietrich Kuhlmann spent over 35 years serving in…"
-    },
-    {
-     "k": "t_nxyOBFxaw",
-     "t": "How does a toxic #vegetable become a popular #Japanese #snack? #konjac #jerky #bigbusiness",
-     "u": "https://www.youtube.com/shorts/t_nxyOBFxaw",
-     "d": "2026-12-21",
-     "s": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and…"
-    },
-    {
-     "k": "hbAc_i_KZU8",
-     "t": "How I Survive As A Street Poet In New York City | The Pay Check",
-     "u": "https://www.youtube.com/watch?v=hbAc_i_KZU8",
-     "d": "2026-12-21",
-     "s": "Zoe Branch is a performance poet and writer living in Brooklyn, New York. She gave up a job in journalism to try her hand at on-demand…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "thoughtemporium": {
    "items": [
@@ -12974,7 +12967,7 @@
      "s": ""
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "lensrentals": {
    "items": [
@@ -13000,7 +12993,7 @@
      "s": "The World Cup just wrapped up its epic conclusion, leaving us with some incredible matches throughout the series. But along with incredible…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "zeptobars": {
    "items": [
@@ -13026,117 +13019,117 @@
      "s": "Die size 5906x3425 µm."
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "fritz": {
    "items": [
     {
-     "k": "tag:flickr.com,2005:/photo/55730111322",
-     "t": "FiveM_b3889_GTAProcess_IgPHnYrtf6",
-     "u": "https://live.staticflickr.com/65535/55730111322_584c088348_b.jpg",
-     "d": "2026-12-28",
+     "k": "tag:flickr.com,2005:/photo/55731852577",
+     "t": "Savanna's Sayonara to Sol",
+     "u": "https://live.staticflickr.com/65535/55731852577_72361f4c4f_b.jpg",
+     "d": "2026-12-29",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55730111332",
-     "t": "🔥 GASET - Nicolas Set @ ALPHA 🔥",
-     "u": "https://live.staticflickr.com/65535/55730111332_af6e374f1a_b.jpg",
-     "d": "2026-12-28",
+     "k": "tag:flickr.com,2005:/photo/55731852677",
+     "t": "Xmas",
+     "u": "https://live.staticflickr.com/65535/55731852677_66c7f20320_b.jpg",
+     "d": "2026-12-29",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55730111742",
-     "t": "Mixed reality - Wall painting by \"die Gräphin\" 2026",
-     "u": "https://live.staticflickr.com/65535/55730111742_4a75014516_b.jpg",
-     "d": "2026-12-28",
+     "k": "tag:flickr.com,2005:/photo/55731853557",
+     "t": "monochrome",
+     "u": "https://live.staticflickr.com/65535/55731853557_203b1d2bc6_b.jpg",
+     "d": "2026-12-29",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55730111772",
+     "k": "tag:flickr.com,2005:/photo/55731854837",
+     "t": "alessia",
+     "u": "https://live.staticflickr.com/65535/55731854837_3cdb4598b1_b.jpg",
+     "d": "2026-12-29",
+     "s": ""
+    },
+    {
+     "k": "tag:flickr.com,2005:/photo/55732816336",
      "t": "",
-     "u": "https://live.staticflickr.com/65535/55730111772_b0f7145eea_b.jpg",
-     "d": "2026-12-28",
+     "u": "https://live.staticflickr.com/65535/55732816336_e9eaa05965_z.jpg",
+     "d": "2026-12-29",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55730111877",
-     "t": "explorer_O2fgnxKCdE",
-     "u": "https://live.staticflickr.com/65535/55730111877_2087c47bc0_b.jpg",
-     "d": "2026-12-28",
+     "k": "tag:flickr.com,2005:/photo/55732816761",
+     "t": "file_000000009bf891f594dd9c1409563be4",
+     "u": "https://live.staticflickr.com/65535/55732816761_e3ea0b6831_b.jpg",
+     "d": "2026-12-29",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55730112312",
+     "k": "tag:flickr.com,2005:/photo/55732974833",
      "t": "",
-     "u": "https://live.staticflickr.com/65535/55730112312_8d0728493a_b.jpg",
-     "d": "2026-12-28",
+     "u": "https://live.staticflickr.com/65535/55732974833_c52e126df4_b.jpg",
+     "d": "2026-12-29",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55730112982",
-     "t": "20261227_110544~3",
-     "u": "https://live.staticflickr.com/65535/55730112982_537aa9a057_b.jpg",
-     "d": "2026-12-28",
+     "k": "tag:flickr.com,2005:/photo/55732975068",
+     "t": "Wow_ozpZEpbKMb",
+     "u": "https://live.staticflickr.com/video/55732975068/17a8b7b40c/360p.mp4?s=eyJpIjo1NTczMjk3NTA2OCwiZSI6MTc5ODUxNjgwMiwicyI6ImU0YWNkNWQ2ZmZhMzY4YjI1ZGZlNDcwMjYyZWI0YWQzNzVjZjNmYTQiLCJ2IjoxfQ",
+     "d": "2026-12-29",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55730113077",
-     "t": "Fedr Racecar Petal",
-     "u": "https://live.staticflickr.com/65535/55730113077_42782288b9_b.jpg",
-     "d": "2026-12-28",
+     "k": "tag:flickr.com,2005:/photo/55732975158",
+     "t": "Random anime AI images, alternatives, remixes #3",
+     "u": "https://live.staticflickr.com/65535/55732975158_f9632d4fc5_b.jpg",
+     "d": "2026-12-29",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55731079661",
-     "t": "Discord_i2YTv8gkPJ",
-     "u": "https://live.staticflickr.com/65535/55731079661_7423761267_b.jpg",
-     "d": "2026-12-28",
+     "k": "tag:flickr.com,2005:/photo/55732975623",
+     "t": "",
+     "u": "https://live.staticflickr.com/65535/55732975623_d29cb64565_b.jpg",
+     "d": "2026-12-29",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55731237173",
-     "t": "No Wind, Rain, or Snow On the Bike I go",
-     "u": "https://live.staticflickr.com/65535/55731237173_8039fc7990_b.jpg",
-     "d": "2026-12-28",
+     "k": "tag:flickr.com,2005:/photo/55732977563",
+     "t": "KETV In Pea Soup Fog",
+     "u": "https://live.staticflickr.com/65535/55732977563_bd979b7824_b.jpg",
+     "d": "2026-12-29",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55731237658",
-     "t": "nomboby is here",
-     "u": "https://live.staticflickr.com/65535/55731237658_1b6d2717bc_b.jpg",
-     "d": "2026-12-28",
+     "k": "tag:flickr.com,2005:/photo/55732977823",
+     "t": "1229-官網長圖切段-2_55125298502_03",
+     "u": "https://live.staticflickr.com/65535/55732977823_29af664532_b.jpg",
+     "d": "2026-12-29",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55731295164",
-     "t": "20260426_173546",
-     "u": "https://live.staticflickr.com/65535/55731295164_225a16d83d_b.jpg",
-     "d": "2026-12-28",
+     "k": "tag:flickr.com,2005:/photo/55732977948",
+     "t": "",
+     "u": "https://live.staticflickr.com/65535/55732977948_2f46466060_b.jpg",
+     "d": "2026-12-29",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55731295564",
-     "t": "شماره خاله شماره خاله حضوری اصفهان شماره خاله تبریز شماره خاله چابهار",
-     "u": "https://live.staticflickr.com/65535/55731295564_9606496c14_b.jpg",
-     "d": "2026-12-28",
+     "k": "tag:flickr.com,2005:/photo/55733031999",
+     "t": "Lego doctor strange photo i took as a kid",
+     "u": "https://live.staticflickr.com/65535/55733031999_c542a9b241_b.jpg",
+     "d": "2026-12-29",
      "s": ""
     },
     {
-     "k": "tag:flickr.com,2005:/photo/55731295794",
-     "t": "DSC_9355-2.jpg",
-     "u": "https://live.staticflickr.com/65535/55731295794_988c7e2a32_b.jpg",
-     "d": "2026-12-28",
-     "s": ""
-    },
-    {
-     "k": "tag:flickr.com,2005:/photo/55731295839",
-     "t": "Turkey Kings Xmas26",
-     "u": "https://live.staticflickr.com/65535/55731295839_e47f77d54f_b.jpg",
-     "d": "2026-12-28",
+     "k": "tag:flickr.com,2005:/photo/55733033484",
+     "t": "file_000000005fc491f99c56a118729f6767",
+     "u": "https://live.staticflickr.com/65535/55733033484_154aefd079_b.jpg",
+     "d": "2026-12-29",
      "s": ""
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "chipscheese": {
    "items": [
@@ -13246,7 +13239,7 @@
      "s": "In-memory compute with LPDDR5X"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "techinsights_web": {
    "items": [
@@ -13293,7 +13286,7 @@
      "s": "IDM Fab Cost & Process Benchmarks JWinters Tue, 12/22/2026 - 19:12 For integrated device manufacturers Run your fabs against the whole…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "caresoft": {
    "items": [
@@ -13330,7 +13323,7 @@
   },
   "carnewschina": {
    "items": [],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "simplexity": {
    "items": [
@@ -13370,15 +13363,15 @@
      "s": "This is part two of the “From Demo to Done: Engineering Hardware That Actually Ships” series discussing some key high-level challenges of…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "ccc": {
    "items": [],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "ifixit_med": {
    "items": [],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "nomagicpill": {
    "items": [
@@ -13488,47 +13481,47 @@
      "s": "An interactive course in the Fujifilm X-T30 III and in street, travel and family photography: a 3D camera, a virtual viewfinder, real…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "semiwiki": {
    "items": [
     {
-     "k": "https://semiwiki.com/?p=377810",
-     "t": "Intel AI-Driven Semiconductor Innovation: From Device Scaling to System Integration",
-     "u": "https://semiwiki.com/semiconductor-manufacturers/intel/377810-intel-ai-driven-semiconductor-innovation-from-device-scaling-to-system-integration/",
-     "d": "2026-12-25",
-     "s": "The semiconductor industry is undergoing a fundamental transformation driven by the rapid advancement of artificial intelligence (AI). For…"
+     "k": "https://semiwiki.com/?p=377704",
+     "t": "Post-Quantum Cryptography in the Hardware Root of Trust",
+     "u": "https://semiwiki.com/security/377704-post-quantum-cryptography-in-the-hardware-root-of-trust/",
+     "d": "2026-12-28",
+     "s": "Premise. Post-quantum cryptography (PQC) has to be built into the hardware root of trust, and the decision belongs to designs that are in…"
     },
     {
-     "k": "https://semiwiki.com/?p=377888",
-     "t": "Synopsys at 40: Four Decades of Technology Innovation",
-     "u": "https://semiwiki.com/eda/synopsys/377888-synopsys-at-40-four-decades-of-technology-innovation/",
-     "d": "2026-12-25",
-     "s": "As the son of a pilot, all I ever wanted was to become one myself—until I discovered the technology that made aviation possible. That…"
+     "k": "https://semiwiki.com/?p=377848",
+     "t": "China’s AI Agents Take on Chip Verification, Challenging U.S. EDA Dominance",
+     "u": "https://semiwiki.com/eda/377848-chinas-ai-agents-take-on-chip-verification-challenging-u-s-eda-dominance/",
+     "d": "2026-12-28",
+     "s": "In 1994, an undetected error in the division logic of the Pentium processor cost Intel $475 million. It only occurred in about one in nine…"
     },
     {
-     "k": "https://semiwiki.com/?p=377816",
-     "t": "CTO Interview with Graeme Hickey of PQShield",
-     "u": "https://semiwiki.com/security/pqshield/377816-cto-interview-with-graeme-hickey-of-pqshield/",
-     "d": "2026-12-24",
-     "s": "Graeme Hickey is Chief Technology Officer at post-quantum cryptography company, PQShield . He has more than 30 years of experience in the…"
+     "k": "https://semiwiki.com/?p=377774",
+     "t": "ChipAgents Named Startup of the Year: From Agentic AI to the Future of Semiconductor Engineering",
+     "u": "https://semiwiki.com/eda/chipagents-ai/377774-chipagents-named-startup-of-the-year-from-agentic-ai-to-the-future-of-semiconductor-engineering/",
+     "d": "2026-12-28",
+     "s": "The semiconductor industry’s transition toward artificial intelligence-native engineering has reached another important milestone. On…"
     },
     {
-     "k": "https://semiwiki.com/?p=377617",
-     "t": "Agentic AI is Making Memory and Packaging Part of the Compute Problem",
-     "u": "https://semiwiki.com/semiconductor-manufacturers/applied-materials/377617-agentic-ai-is-making-memory-and-packaging-part-of-the-compute-problem/",
-     "d": "2026-12-24",
-     "s": "IEDM 2026 broke another record this year with both papers submitted and registrations. This has been an amazing year for the semiconductor…"
+     "k": "https://semiwiki.com/?p=377421",
+     "t": "PDF Solutions: From a Niche Yield Improvement Software Company to a Toll Collector on Semiconductor Autonomy",
+     "u": "https://semiwiki.com/eda/pdf-solutions/377421-pdf-solutions-from-a-niche-yield-improvement-software-company-to-a-toll-collector-on-semiconductor-autonomy/",
+     "d": "2026-12-27",
+     "s": "Why PDF Solutions should increasingly be valued as infrastructure for autonomous semiconductor manufacturing. Looking Back I first bought…"
     },
     {
-     "k": "https://semiwiki.com/?p=377665",
-     "t": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
-     "u": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
-     "d": "2026-12-24",
-     "s": "When a program can’t hit its dates, we reach for the shortcuts. Add headcount. Spend money. Raise the goal. Roll out a new framework from…"
+     "k": "https://semiwiki.com/?p=377719",
+     "t": "CEO Interview with Kevin Berghoff of QuantumDiamonds",
+     "u": "https://semiwiki.com/ceo-interviews/377719-ceo-interview-with-kevin-berghoff-of-quantumdiamonds/",
+     "d": "2026-12-27",
+     "s": "Kevin Berghoff is co-founder and CEO of QuantumDiamonds, where he leads commercial strategy, fundraising and partnerships. Before starting…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "ksn_web": {
    "items": [
@@ -13582,10 +13575,17 @@
      "s": "Patreon Thanks to our new Patreon supporters! Kyle Paxton Irving Patrick Chase Robert Angerer Willow Cheney Chris Cramer Paul Nawashar…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "heddels": {
    "items": [
+    {
+     "k": "https://www.heddels.com/?p=252258",
+     "t": "This Momotaro Type I is Garment-Dyed with Shikon Roots",
+     "u": "https://www.heddels.com/2026/12/this-momotaro-type-is-garment-dyed-with-shikon-roots/",
+     "d": "2026-12-28",
+     "s": "While I miss Momotaro‘s more whimsical, folklore-inspired branding, I have to admit their soft rebrand has spawned the most interesting...…"
+    },
     {
      "k": "https://www.heddels.com/?p=252246",
      "t": "Pull Up in Allevol’s Horween Chromexcel German Army Training Shoe (GAT)",
@@ -13648,16 +13648,9 @@
      "u": "https://www.heddels.com/2026/12/iron-resin-collabs-with-newly-resurrected-scout-motors/",
      "d": "2026-12-14",
      "s": "Iron & Resin and the newly resurrected Scout Motors have come together to celebrate the things we leave our mark... The post Iron & Resin…"
-    },
-    {
-     "k": "https://www.heddels.com/?p=251052",
-     "t": "Duckworth – Montana Merino Wool Made Holistically in the USA",
-     "u": "https://www.heddels.com/2026/12/duckworth-montana-merino-wool-made-holistically-in-the-usa/",
-     "d": "2026-12-12",
-     "s": "Together with The Rocky Mountains of Montana can be an unforgiving place. With elevations in locations like the Beartooth Mountains... The…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "fashionrev": {
    "items": [
@@ -13676,7 +13669,7 @@
      "s": "In Conversation with: Dr. Julia English. Beyond functionality: How repair forces us to slow down and cherish our clothing. By: Fashion…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "apriori": {
    "items": [
@@ -13812,7 +13805,7 @@
      "s": "Ask a European regulator how to handle a new technology, and the instinct is predictable: find someone to blame, then write a rule so it…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "galorath": {
    "items": [
@@ -13824,7 +13817,7 @@
      "s": "Without defensible cost estimates grounded in parametric relationships, risk quantification rests on assumptions, not evidence. Christopher…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "icknowledge": {
    "items": [
@@ -13871,11 +13864,11 @@
      "s": "IDM Fab Cost & Process Benchmarks JWinters Tue, 12/22/2026 - 19:12 For integrated device manufacturers Run your fabs against the whole…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "semianalysis": {
    "items": [],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "bnef": {
    "items": [
@@ -13950,7 +13943,7 @@
      "s": "By Colin McKerracher, BloombergNEF Few issues have forced their way up the political agenda this year as dramatically as energy security.…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "iceaa": {
    "items": [
@@ -14025,10 +14018,52 @@
      "s": "Cost Estimating NewsBrief: October 2, 2026 $30B more is needed for air traffic control modernization, Transportation secretary says…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "humanoidguide": {
    "items": [
+    {
+     "k": "https://humanoid.guide/welcome-menteebot-v3-1/",
+     "t": "Welcome, MenteeBot V3.1!",
+     "u": "https://humanoid.guide/welcome-menteebot-v3-1/",
+     "d": "2026-12-28",
+     "s": "MenteeBot V3.1 is a humanoid robot from Mentee Robotics, an Israeli company that is now part of Mobileye. It stands 175 centimeters tall,…"
+    },
+    {
+     "k": "https://humanoid.guide/welcome-r2d3/",
+     "t": "Welcome, R2D3!",
+     "u": "https://humanoid.guide/welcome-r2d3/",
+     "d": "2026-12-28",
+     "s": "R2D3 is an open robotics development platform from Droid, formerly Open Droids, built for mobile manipulation research. It combines a…"
+    },
+    {
+     "k": "https://humanoid.guide/bmws-figure-03-test-ended-by-early-october-at-spartanburg/",
+     "t": "BMW’s Figure 03 test ended by early October at Spartanburg",
+     "u": "https://humanoid.guide/bmws-figure-03-test-ended-by-early-october-at-spartanburg/",
+     "d": "2026-12-28",
+     "s": "BMW told Forbes its Figure 03 trial ran outside production at Spartanburg, even as a December video reused July footage of the robot on the…"
+    },
+    {
+     "k": "https://humanoid.guide/welcome-nori-a3/",
+     "t": "Welcome, NORI A3!",
+     "u": "https://humanoid.guide/welcome-nori-a3/",
+     "d": "2026-12-28",
+     "s": "The NORI A3 is a compact home robot from San Francisco’s Nori Robotics. It moves on a wheeled base and uses two arms mounted on a…"
+    },
+    {
+     "k": "https://humanoid.guide/ubtech-robot-production-reaches-5000-with-a-walker-s3/",
+     "t": "UBTECH robot production reaches 5,000 with a Walker S3",
+     "u": "https://humanoid.guide/ubtech-robot-production-reaches-5000-with-a-walker-s3/",
+     "d": "2026-12-28",
+     "s": "UBTECH says its Liuzhou plant built its 5,000th robot, a Walker S3, as some of the factory’s robots deliver parts and supplies to its own…"
+    },
+    {
+     "k": "https://humanoid.guide/welcome-karna/",
+     "t": "Welcome, KARNA!",
+     "u": "https://humanoid.guide/welcome-karna/",
+     "d": "2026-12-28",
+     "s": "KARNA is a bipedal industrial humanoid developed by iHub Robotics in Kochi, India. The company designed it for heavy assembly, material…"
+    },
     {
      "k": "https://humanoid.guide/welcome-aero-hand/",
      "t": "Welcome, Aero Hand!",
@@ -14056,54 +14091,54 @@
      "u": "https://humanoid.guide/welcome-udh-3-7/",
      "d": "2026-12-27",
      "s": "The UDH from DH Robotics is a dexterous robotic hand designed for humanoid deployment. It earns an overall hand score of 4 out of 10,…"
-    },
-    {
-     "k": "https://humanoid.guide/welcome-tara-gen2/",
-     "t": "Welcome, Tara Gen2!",
-     "u": "https://humanoid.guide/welcome-tara-gen2/",
-     "d": "2026-12-27",
-     "s": "Tara Gen2 is a full body industrial humanoid developed by iHub Robotics in India. At 190 cm tall, it is designed to work at counters,…"
-    },
-    {
-     "k": "https://humanoid.guide/welcome-twindex/",
-     "t": "Welcome, TwinDEX!",
-     "u": "https://humanoid.guide/welcome-twindex/",
-     "d": "2026-12-26",
-     "s": "TwinDEX is a prototype robotic hand system from X Square Robot, an embodied AI company in Shenzhen, China. The design pairs a wearable hand…"
-    },
-    {
-     "k": "https://humanoid.guide/welcome-robee-f/",
-     "t": "Welcome, RoBee F!",
-     "u": "https://humanoid.guide/welcome-robee-f/",
-     "d": "2026-12-26",
-     "s": "RoBee F is a wheeled humanoid from Italy’s Oversonic Robotics, designed to move and handle materials inside warehouses and production…"
-    },
-    {
-     "k": "https://humanoid.guide/knr-unveils-super-humanoid-with-a-claimed-600-kg-lift-capacity/",
-     "t": "KNR unveils Super Humanoid with a claimed 600 kg lift capacity",
-     "u": "https://humanoid.guide/knr-unveils-super-humanoid-with-a-claimed-600-kg-lift-capacity/",
-     "d": "2026-12-26",
-     "s": "KNR Systems has assembled a hydraulic humanoid prototype that stands 2.9 meters tall and is designed to lift up to 600 kg with both arms,…"
-    },
-    {
-     "k": "https://humanoid.guide/schaeffler-to-test-humanoids-factory-robots-for-16-hours-a-day/",
-     "t": "Schaeffler to test Humanoid’s factory robots for 16 hours a day",
-     "u": "https://humanoid.guide/schaeffler-to-test-humanoids-factory-robots-for-16-hours-a-day/",
-     "d": "2026-12-26",
-     "s": "Schaeffler will test whether Humanoid's wheeled robots can operate reliably for 16 hours a day in a trial lasting three to six months at…"
-    },
-    {
-     "k": "https://humanoid.guide/welcome-prowhite-2-0/",
-     "t": "Welcome, ProWhite 2.0!",
-     "u": "https://humanoid.guide/welcome-prowhite-2-0/",
-     "d": "2026-12-26",
-     "s": "ProWhite 2.0 is a wheeled industrial humanoid from PL Universe Robotics, built for factory floors and research labs. It stands 203.5…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "therobotreport": {
    "items": [
+    {
+     "k": "https://www.therobotreport.com/?p=597698",
+     "t": "10 most popular robotics stories of 2026",
+     "u": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+     "d": "2026-12-28",
+     "s": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026. The post 10 most popular…"
+    },
+    {
+     "k": "https://www.therobotreport.com/?p=590363",
+     "t": "Robotics Summit 2027 call for speakers ends Dec. 30",
+     "u": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
+     "d": "2026-12-28",
+     "s": "The Robotics Summit & Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more. The post Robotics…"
+    },
+    {
+     "k": "https://www.therobotreport.com/?p=597686",
+     "t": "Finding tiny lung tumors is just the beginning for Intuitive’s Ion robot",
+     "u": "https://www.therobotreport.com/finding-tiny-lung-tumors-just-the-beginning-for-intuitives-ion-robot/",
+     "d": "2026-12-23",
+     "s": "Ion uses fiber-optic shape-sensing technology to navigate the lung’s intricate airways, helping physicians biopsy and pinpoint tiny tumors.…"
+    },
+    {
+     "k": "https://www.therobotreport.com/?p=597667",
+     "t": "Why scaling robotics in 2027 requires more than AI",
+     "u": "https://www.therobotreport.com/why-scaling-robotics-in-2027-requires-more-than-ai/",
+     "d": "2026-12-22",
+     "s": "Locus Robotics discusses why fleet reliability, operational efficiency, safety, and ROI will be critical to scaling robot deployments in…"
+    },
+    {
+     "k": "https://www.therobotreport.com/?p=597678",
+     "t": "Five Pillars of Successful Robotics Adoption",
+     "u": "https://www.therobotreport.com/five-pillars-of-successful-robotics-adoption/",
+     "d": "2026-12-22",
+     "s": "Demonstrating the ability of a robot to perform a specific task is one thing, but engineering it to perform multiple tasks reliably…"
+    },
+    {
+     "k": "https://www.therobotreport.com/?p=597656",
+     "t": "The 2026 robotics year in review",
+     "u": "https://www.therobotreport.com/the-2026-robotics-year-in-review/",
+     "d": "2026-12-21",
+     "s": "Unpacking the 2026 robotics stories that sparked curiosity and debate across the industry and our newsroom. The post The 2026 robotics year…"
+    },
     {
      "k": "https://www.therobotreport.com/?p=597642",
      "t": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -14166,54 +14201,26 @@
      "u": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/",
      "d": "2026-12-15",
      "s": "At Saddle Creek’s facility, identical mobile manipulators are handling both trailer unloading and palletization—delivering a flexible…"
-    },
-    {
-     "k": "https://rrstage1026.wpenginepowered.com/?p=597530",
-     "t": "Meet the robots helping FedEx deliver packages through the holidays",
-     "u": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
-     "d": "2026-12-14",
-     "s": "Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush. The post Meet the robots helping…"
-    },
-    {
-     "k": "https://rrstage1026.wpenginepowered.com/the-hidden-data-problem-holding-back-physical-ai/",
-     "t": "The hidden data problem holding back physical AI",
-     "u": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
-     "d": "2026-12-11",
-     "s": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden…"
-    },
-    {
-     "k": "https://rrstage1026.wpenginepowered.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
-     "t": "Why cataract surgery is an eye-opening challenge for robots",
-     "u": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
-     "d": "2026-12-11",
-     "s": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. The…"
-    },
-    {
-     "k": "https://rrstage1026.wpenginepowered.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
-     "t": "How Hai Robotics doubled its contracted robots in three months",
-     "u": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
-     "d": "2026-12-10",
-     "s": "HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft).…"
-    },
-    {
-     "k": "https://rrstage1026.wpenginepowered.com/black-forest-labs-acquires-mimic-robotics/",
-     "t": "Black Forest Labs acquires mimic robotics",
-     "u": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
-     "d": "2026-12-10",
-     "s": "mimic robotics will be joining Black Forest Labs and operate as Black Forest Labs Robotics, the company's dedicated robotics division. The…"
-    },
-    {
-     "k": "https://rrstage1026.wpenginepowered.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
-     "t": "Teradyne Robotics sues China’s Dobot over cobot patents",
-     "u": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
-     "d": "2026-12-10",
-     "s": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu.…"
     }
    ],
-   "checkedAt": "2026-12-21"
+   "checkedAt": "2026-12-29"
   },
   "ieeespectrum": {
    "items": [
+    {
+     "k": "https://spectrum.ieee.org/neuromorphic-gadgets",
+     "t": "Brain-Like Computing Is Coming to Consumers in 2027",
+     "u": "https://spectrum.ieee.org/neuromorphic-gadgets",
+     "d": "2026-12-28",
+     "s": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far…"
+    },
+    {
+     "k": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+     "t": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+     "u": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+     "d": "2026-12-27",
+     "s": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup…"
+    },
     {
      "k": "https://spectrum.ieee.org/analog-ai-chips",
      "t": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
@@ -14304,133 +14311,119 @@
      "u": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
      "d": "2026-12-16",
      "s": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their…"
-    },
-    {
-     "k": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-     "t": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-     "u": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-     "d": "2026-12-15",
-     "s": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile…"
-    },
-    {
-     "k": "https://spectrum.ieee.org/tryengineering-at-20",
-     "t": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
-     "u": "https://spectrum.ieee.org/tryengineering-at-20",
-     "d": "2026-12-14",
-     "s": "IEEE launched TryEngineering in 2006, administered by IEEE Educational Activities , with a simple but ambitious goal: make engineering more…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "hellot": {
    "items": [
     {
-     "k": "https://www.hellot.net/news/article.html?no=117415",
-     "t": "UNIST·서울대, 수소 생산부터 저장·추출까지 가능한 촉매 개발",
-     "u": "https://www.hellot.net/news/article.html?no=117415",
+     "k": "https://www.hellot.net/news/article.html?no=117452",
+     "t": "[그녀에게 듣다] “항상 오늘이 제일 저점이라고 생각해요”",
+     "u": "https://www.hellot.net/news/article.html?no=117452",
+     "d": "2026-12-29",
+     "s": "건설 현장, 물류 창고, 개발자로 가득 찬 회의실. 아직도 많은 산업 현장에서 여성은 소수입니다. 하지만 그 안에서 묵묵히, 때로는 거침없이 자기 자리를 만들어가는 사람들이 있습니다. '그녀에게 듣다'는 남성이 다수인 업계에서 활약하고 있는 여성들을…"
+    },
+    {
+     "k": "https://www.hellot.net/news/article.html?no=117451",
+     "t": "심플랫폼, 국가과학AI연구센터 AI 연구 플랫폼 구축 나선다",
+     "u": "https://www.hellot.net/news/article.html?no=117451",
+     "d": "2026-12-29",
+     "s": "산업용 AI-OS 전문기업 심플랫폼(444530)이 정부출연연구기관의 AI 연구 인프라 구축에 참여할 기회를 잡았다. 심플랫폼은 국가과학AI연구센터(NAIS)가 추진하는 '과학 AI 랩(Lab)' 구축 사업의 우선협상 대상자로 선정됐다고 29일…"
+    },
+    {
+     "k": "https://www.hellot.net/news/article.html?no=117450",
+     "t": "젠스파크, MS 손잡고 기업용 AI 워크스페이스 공략 강화",
+     "u": "https://www.hellot.net/news/article.html?no=117450",
+     "d": "2026-12-29",
+     "s": "글로벌 AI 워크스페이스 기업 젠스파크(Genspark.ai)가 마이크로소프트(MS)와의 협업을 앞세워 기업 시장 공략에 속도를 낸다. 기업 내부에 쌓인 지식을 AI 에이전트의 업무 수행에 연결하는 것이 핵심이다. 젠스파크는 MS의 AI 에이전트…"
+    },
+    {
+     "k": "https://www.hellot.net/news/article.html?no=117449",
+     "t": "뉴패러다임, 숏폼 마케팅 SaaS '스타트뷰'에 프리A 투자",
+     "u": "https://www.hellot.net/news/article.html?no=117449",
+     "d": "2026-12-29",
+     "s": "초기 스케일업 전문 액셀러레이터 뉴패러다임인베스트먼트(공동대표 배상승·박제현, 이하 뉴패러다임)가 AI 기반 숏폼 크리에이터 마케팅 플랫폼 운영사 스타트뷰(대표 이기훈)에 프리A 투자를 단행했다고 29일 밝혔다. 투자 금액은 공개하지 않았다.…"
+    },
+    {
+     "k": "https://www.hellot.net/news/article.html?no=117448",
+     "t": "중견기업 글로벌 도약 이끌 10대 초격차 기술 확정…AI반도체·피지컬AI·차세대원자로",
+     "u": "https://www.hellot.net/news/article.html?no=117448",
+     "d": "2026-12-29",
+     "s": "산업부, 29일 제5차 월드클래스 10대 날개 원탁회의…수요 349건 중 28개 후보기술 검증 기술개발 시급한 1개 과제 2028년 선도프로젝트…나머지 9개는 2029년 착수 목표 산업통상부가 12월 29일 서울 대한상공회의소에서 강감찬…"
+    },
+    {
+     "k": "https://www.hellot.net/news/article.html?no=117447",
+     "t": "산업부·노동부, 국제표준 제정 앞서 '휴머노이드 로봇 안전 가이드' 마련",
+     "u": "https://www.hellot.net/news/article.html?no=117447",
+     "d": "2026-12-29",
+     "s": "위험성평가·안전조치 이행 땐 방호울타리 없이 협업 가능 보행·충돌·배터리 3대 위험 기준 제시…2027년 1월 기업 설명회 산업통상부와 고용노동부가 12월 29일 국제 안전표준이 제정되기 전에 현장에서 바로 적용할 수 있는 '휴머노이드 로봇 안전…"
+    },
+    {
+     "k": "https://www.hellot.net/news/article.html?no=117446",
+     "t": "KAIST, 가상 도로서 3만 번 운전한 자율주행 AI…엔비디아 국제대회 혁신상",
+     "u": "https://www.hellot.net/news/article.html?no=117446",
+     "d": "2026-12-29",
+     "s": "KAIST 연구진이 주행 영상에서 학습 장면을 고르는 일부터 가상 도로 훈련까지 자율주행 AI 개발 전 과정을 직접 구현해 국제대회에서 혁신상을 받았다. KAIST는 조천식모빌리티대학원 금동석 교수 연구팀이 엔비디아 자율주행 연구그룹 등이 주최한…"
+    },
+    {
+     "k": "https://www.hellot.net/news/article.html?no=117437",
+     "t": "[봇규가 다봐드림] 청소 다 했어? 그럼 씻고 자!...걸레까지 찌는 로보락의 유난스러운 하루",
+     "u": "https://www.hellot.net/news/article.html?no=117437",
      "d": "2026-12-28",
-     "s": "그린수소 생산과 저장, 추출 등 세 가지 공정에 모두 활용할 수 있는 다기능성 촉매가 개발됐다. 수소 생산에 필요한 전력 소모를 줄이고 저장·추출 공정의 효율을 높여 수소 공급 비용을 절감할 수 있을 것으로 기대된다. 울산과학기술원(UNIST)은…"
+     "s": "청소를 시켜야 할 녀석을 양손으로 번쩍 들어 올렸다. 배터리 잔량 9%, 충전이 필요하다는 신호를 보내는 로봇청소기. 집안일에서 해방되기는커녕 녀석부터 스테이션에 데려다줘야 할 판이다. 이왕 집안일을 맡길 녀석이라면 다음 다섯 가지 역량은 갖췄으면…"
     },
     {
-     "k": "https://www.hellot.net/news/article.html?no=117414",
-     "t": "[헬로즈업] “기술 쇼케이스는 끝났다, 숫자로 증명하라”… 북미 A3가 밝힌 2027년 자동화 ‘5대 승부처’",
-     "u": "https://www.hellot.net/news/article.html?no=117414",
-     "d": "2026-12-27",
-     "s": "북미자동화진흥협회(A3) 2027 전망 발표… 자동차 부진을 반도체·전자·바이오·소비재 로봇 수요가 상쇄 인공지능(AI)은 '상용화 검증대'에 진입했으며, 단순 데모를 넘어 규격 충족과 다운타임 방어 능력 입증해야 중소제조업(SME) 진입 장벽…"
+     "k": "https://www.hellot.net/news/article.html?no=117445",
+     "t": "SiC 웨이퍼 결함, AI로 찾고 입체 모양까지 분석…KICET·연암대 개발",
+     "u": "https://www.hellot.net/news/article.html?no=117445",
+     "d": "2026-12-28",
+     "s": "XRT 영상 9만6천 건 학습…결함 3종 분류 정확도 평균 90% 이상 분석 시간 6시간 이상→10분 이내 단축, 열처리 전후 변화 비교 한국세라믹기술원은 신윤지 박사 연구팀과 연암공과대학교 김영수 교수 연구팀이 인공지능(AI) 기반 웨이퍼 결함…"
     },
     {
-     "k": "https://www.hellot.net/news/article.html?no=117413",
-     "t": "[헬로즈업] “코드 짜는 비서에서 자율 실행 동료로”… BR이 밝힌 2027년 엔지니어링 4대 트렌드",
-     "u": "https://www.hellot.net/news/article.html?no=117413",
-     "d": "2026-12-27",
-     "s": "Bamp;R 분석… 단순 코드 생성을 넘어 자율 테스트·수정까지 완결하는 ‘에이전틱 엔지니어링’ 본격화 할루시네이션(환각) 막는 ‘도메인 맥락(Context)’ 결합으로 기계 지침과 하드웨어 종속성 완벽 반영 개입자(In-the-loop)에서 최종…"
+     "k": "https://www.hellot.net/news/article.html?no=117444",
+     "t": "중기부, 협력형 RD 한데 묶어 '개방협력형 기술개발' 본격 가동",
+     "u": "https://www.hellot.net/news/article.html?no=117444",
+     "d": "2026-12-28",
+     "s": "29일 1차 공고…170개 과제에 192억 원, 2027년 전체 478개·809억 기술이전사업화·구매연계·상생협력 통합, 1단계 9개월 1억 지원 중소벤처기업부가 12월 29일 '2027년도 개방협력형기술개발(Ramp;D) 1차 시행계획'을…"
     },
     {
-     "k": "https://www.hellot.net/news/article.html?no=117412",
-     "t": "[봇규가 간다] 로봇, 씨앗을 찾아라 ⑥ | 로봇 팔은 'A+', 로봇 다리도 'A+'...그런데 로봇은 'F'?",
-     "u": "https://www.hellot.net/news/article.html?no=117412",
-     "d": "2026-12-27",
-     "s": "인공지능(AI)에게는 코드를 물어보고 전선에는 테스터(Tester)를 물려봤다. 영상에 맞춰 로봇 팔(Robot Arm)을 움직이도록 설계한 한 대학생의 오류 해결 방식이다. 잘못 짠 코드는 AI에 입력하는 프롬프트(Prompt)를 바꿔가며…"
+     "k": "https://www.hellot.net/news/article.html?no=117443",
+     "t": "수출바우처 예산 2배로…역대 최대 3,137억 원·기업당 최대 2.4억 지원",
+     "u": "https://www.hellot.net/news/article.html?no=117443",
+     "d": "2026-12-28",
+     "s": "30일부터 내년 1월 15일까지 1차 모집…기업 성장 단계별 맞춤 지원으로 개편 '글로벌 스케일업 500' 첫 가동, 국고보조율 80% 확대 중소벤처기업부가 2027년 수출바우처 예산을 2배 이상 늘려 역대 최대인 3,137억 원 규모로 운영한다.…"
     },
     {
-     "k": "https://www.hellot.net/news/article.html?no=117398",
-     "t": "엔비디아, 올해만 700억 달러 투자...AI의 '중앙은행'",
-     "u": "https://www.hellot.net/news/article.html?no=117398",
-     "d": "2026-12-27",
-     "s": "글로벌 인공지능(AI) 반도체 시장을 주도하는 엔비디아가 올해 AI 관련 기업에 최소 700억 달러를 투자한 것으로 나타났다. AI 반도체 공급사를 넘어 산업 전반에 자금을 공급하는 핵심 투자자로 부상하면서 AI 생태계 내 영향력을 확대하고 있다.…"
+     "k": "https://www.hellot.net/news/article.html?no=117442",
+     "t": "명장의 50년 손끝 기술, AI로 잇는다…산업부 '조선 M.AX 명장 간담회'",
+     "u": "https://www.hellot.net/news/article.html?no=117442",
+     "d": "2026-12-28",
+     "s": "28일 부산 롯데호텔서 기술명장 8명 초청…장관 표창 수여 제조암묵지 AI모델 개발 48억 투입, 내년 AI 솔루션 사업 2,434억 추진 산업통상부가 12월 28일 부산 롯데호텔에서 현장에서 최대 50여 년을 일한 조선업 기술명장 8명을 초청해…"
     },
     {
-     "k": "https://www.hellot.net/news/article.html?no=117394",
-     "t": "[이슈 포커스] 노동의 해방인가, 대량 실업인가…AI 거물 5인의 엇갈리는 미래 전망",
-     "u": "https://www.hellot.net/news/article.html?no=117394",
-     "d": "2026-12-27",
-     "s": "인공지능(AI)이 인간의 지적 능력을 빠르게 따라잡으면서 노동의 미래를 둘러싼 논쟁이 격화하고 있다. AI가 인간을 생계를 위한 노동에서 해방할 것이라는 낙관론과 대량 실업 및 사회적 불평등을 초래할 것이라는 경고가 동시에 나온다.…"
+     "k": "https://www.hellot.net/news/article.html?no=117441",
+     "t": "우수재활용인증(GR) 대상품목 15개 늘었다…음극재·텅스텐 재생분말 포함",
+     "u": "https://www.hellot.net/news/article.html?no=117441",
+     "d": "2026-12-28",
+     "s": "국표원, 29일 공고…핵심광물·산업용 재생원료 위주로 선정 2027년부터 품질인증기준 제정, 공공기관 의무구매·조달 가점 산업통상부 국가기술표준원이 우수재활용제품(GR) 인증 신규 대상품목 15개를 최종 선정해 12월 29일 공고하고 2027년부터…"
     },
     {
-     "k": "https://www.hellot.net/news/article.html?no=117404",
-     "t": "[봇규의 헬로BOT] 로봇, 현장 체질이야? | 로봇의 시대인가, 로봇을 맞이하는 우리의 시대인가",
-     "u": "https://www.hellot.net/news/article.html?no=117404",
-     "d": "2026-12-26",
-     "s": "만약 로봇이 먼저 산업혁명을 일으킨 세상에 인간이 뒤늦게 등장했다면 어떨까. 인간의 신체적 특성에 맞게 생산 설비를 개조하는 사업이 생기고, 로봇의 관점에서 인간이 제법 쓸 만한 노동력인지 평가하는 연구도 진행됐을지 모른다. 지금은 그 반대의 상황.…"
+     "k": "https://www.hellot.net/news/article.html?no=117440",
+     "t": "첨단산업 특성화대학원 20곳 뭉친다…석·박사 인재양성 협의체 출범",
+     "u": "https://www.hellot.net/news/article.html?no=117440",
+     "d": "2026-12-28",
+     "s": "총괄협의체와 반도체·배터리 등 6개 산업별 협의체 구성 올해 로봇·항공방산 추가해 20개 대학원에 600억 지원, 비수도권 6곳 신규 산업통상부가 12월 28일 첨단산업 특성화대학원 협의체를 구성하고 출범 회의를 열었다. 20개 특성화대학원 사업…"
     },
     {
-     "k": "https://www.hellot.net/news/article.html?no=117411",
-     "t": "[봇규의 헬로BOT] 로봇, 현장 체질이야? ⑥ | 잘 키운 ‘로봇 생태계’ 하나, 열 가지 ‘초격차’ 로봇 기술 안 부럽다?",
-     "u": "https://www.hellot.net/news/article.html?no=117411",
-     "d": "2026-12-26",
-     "s": "세계적인 축구 선수를 배출한 나라와 세대교체를 거듭하면서도 강팀의 위상을 유지하는 나라. 두 나라의 축구 경쟁력을 동일하게 평가할 수 있을까. 국가대표팀의 성적이 특정 선수의 기량에 크게 좌우된다면, 그가 은퇴한 이후에는 전력이 급격히 약해질 수도…"
-    },
-    {
-     "k": "https://www.hellot.net/news/article.html?no=117410",
-     "t": "[봇규의 헬로BOT] 로봇, 현장 체질이야? ⑤ | 로봇에게도 필요한 ‘브레이크’...“AI가 내린 정답도 거부할 수 있어야”",
-     "u": "https://www.hellot.net/news/article.html?no=117410",
-     "d": "2026-12-26",
-     "s": "배터리를 가득 충전했는데도 출근 준비가 끝나지 않은 로봇이 있다. 이 로봇이 추가로 공급받아야 할 것은 다름 아닌 질소. 사람을 대신해 가연성 가스에 노출될 수 있는 산업 현장을 돌아다녀야 하는 로봇의 이야기다. 사람을 위험으로부터 보호하고자…"
-    },
-    {
-     "k": "https://www.hellot.net/news/article.html?no=117409",
-     "t": "[봇규의 헬로BOT] 로봇, 현장 체질이야? ④ | AI의 정답에 ‘유통기한’이 있다?...로봇은 타이밍 싸움",
-     "u": "https://www.hellot.net/news/article.html?no=117409",
-     "d": "2026-12-26",
-     "s": "0.26초와 0.057초. 국내 인공지능(AI) 모델 기술 업체 노타가 로봇의 동작을 생성하는 AI 모델을 최적화하면서 제시한 두 수치다. 이들 지표의 차이는 0.203초. 사람에게는 잠깐이지만 초당 1m씩 움직이는 컨베이어 위라면 상품의 위치가…"
-    },
-    {
-     "k": "https://www.hellot.net/news/article.html?no=117408",
-     "t": "[봇규의 헬로BOT] 로봇, 현장 체질이야? ③ | 힘 조절 좀 하세요, 로봇씨",
-     "u": "https://www.hellot.net/news/article.html?no=117408",
-     "d": "2026-12-26",
-     "s": "종이컵 하나를 집으라고 했더니 로봇의 악력이 너무 좋은 것도 문제다. 손가락에 힘을 빼라고 했더니 이번에는 컵을 놓칠 판. 그런데 미국 항공우주국(NASA)의 엔지니어링 조직에 기계 손 사용법을 가르쳐 준 사람이 있었다. 바로…"
-    },
-    {
-     "k": "https://www.hellot.net/news/article.html?no=117407",
-     "t": "[봇규의 헬로BOT] 로봇, 현장 체질이야? ② | ‘본 대로’ 움직이는 로봇...못 본 상황에서는 어쩌나",
-     "u": "https://www.hellot.net/news/article.html?no=117407",
-     "d": "2026-12-26",
-     "s": "“하는 거 잘 봤지? 이제 네가 해 봐” 숙련 작업자가 신입 사원에게 건넬 법한 이 말을 로봇에게도 해보려는 생태계가 있다. 그렇지만 선생님의 팔 길이와 학생의 팔 길이가 다르고, 관절을 움직일 수 있는 범위도 제각각. 사람의 움직임을 고스란히…"
-    },
-    {
-     "k": "https://www.hellot.net/news/article.html?no=117406",
-     "t": "[봇규의 헬로BOT] 로봇, 현장 체질이야? ① | 휴머노이드가 ‘일당백’? 그래서 일당은 얼마죠?",
-     "u": "https://www.hellot.net/news/article.html?no=117406",
-     "d": "2026-12-26",
-     "s": "로봇 팔(Robot Arm)에 관절을 더 달면 움직일 수 있는 방향도 늘어난다. 그런데 세 축(Axis)이면 끝날 일을 여섯 축짜리 로봇에 맡기면? 못 할 건 없겠지만, 남는 세 축의 가치부터 설명해야 할 판. 글로벌 산업용 로봇 제조사…"
-    },
-    {
-     "k": "https://www.hellot.net/news/article.html?no=117401",
-     "t": "키보드 대신 목소리로…빅3의 음성 AI 시장 쟁탈전",
-     "u": "https://www.hellot.net/news/article.html?no=117401",
-     "d": "2026-12-26",
-     "s": "텍스트 기반으로 성장해 온 생성형 인공지능(AI) 시장이 음성 중심으로 확장하고 있다. 오픈AI와 앤트로픽, 메타 등 글로벌 AI 기업들이 음성 명령만으로 컴퓨터를 제어하고 다양한 업무를 수행할 수 있는 기술을 잇달아 공개하며 시장 선점 경쟁에…"
-    },
-    {
-     "k": "https://www.hellot.net/news/article.html?no=117391",
-     "t": "[이슈 포커스] 신입사원 대체하는 AI…좁아지는 청년 취업문",
-     "u": "https://www.hellot.net/news/article.html?no=117391",
-     "d": "2026-12-26",
-     "s": "인공지능(AI)이 빠르게 발전하면서 기업의 인력 수요와 업무 방식에도 변화가 나타나고 있다. 특히 기존 신입사원들이 담당하던 업무를 AI가 대체하기 시작하면서 노동시장에 첫발을 내딛는 청년층의 취업난이 더욱 심화할 수 있다는 우려가 나온다.…"
+     "k": "https://www.hellot.net/news/article.html?no=117439",
+     "t": "[헬로스톡] 12/28 주목할 종목 : SK하이닉스·현대차·한전KPS·브릴스",
+     "u": "https://www.hellot.net/news/article.html?no=117439",
+     "d": "2026-12-28",
+     "s": "오늘의 시장 한눈에 28일 코스피는 107.34포인트(2.05%) 내린 5,139.09로 3일 만에 하락했다. 미국 대통령의 대중 반도체 수출통제법 발효 허용 방침과 미국 반도체주 약세 등 영향으로 하락 출발한 증시는 장중 배당락일을 하루 앞두고…"
     }
    ],
-   "checkedAt": "2026-12-28"
+   "checkedAt": "2026-12-29"
   },
   "hackteria": {
    "items": [],
